@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Method &mdash; Can LLMs Assess Complex Competencies?</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <a href="index.html" class="logo">AlignED</a>
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="method.html">Method</a>
+        <a href="results.html">Results</a>
+        <a href="rubric.html">Rubric</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Page Header -->
+  <div class="container">
+    <div class="page-header">
+      <h1>Method</h1>
+      <p class="subtitle">How we tested whether LLMs can assess complex competencies</p>
+    </div>
+  </div>
+
+  <!-- Content -->
+  <div class="container">
+    <section class="prose">
+
+      <h2 style="border-top: none; padding-top: 0;">The Task: GRE "Analyse an Argument"</h2>
+      <p>
+        We use the GRE "Analyse an Argument" task as our assessment instrument. This task
+        asks students to examine the logical soundness of a given argument by identifying
+        unstated assumptions, evaluating evidence, and explaining what the implications
+        would be if those assumptions proved unwarranted.
+      </p>
+      <p>
+        This task is well suited to our purpose for three reasons:
+      </p>
+      <ul>
+        <li>
+          <strong>It directly tests analytical thinking</strong> &mdash; the core complex
+          competency we are interested in. Students must reason about reasoning, not merely
+          recall facts.
+        </li>
+        <li>
+          <strong>It has an established, publicly available rubric</strong> &mdash; ETS
+          provides a detailed 6-point scoring guide that defines what performance looks like
+          at each level, from "fundamentally deficient" (1) to "outstanding" (6).
+        </li>
+        <li>
+          <strong>Expert-scored sample essays exist at every level</strong> &mdash; ETS
+          publishes real student essays scored by expert raters with detailed commentary,
+          providing ground truth for comparison.
+        </li>
+      </ul>
+
+      <h2>The Essays</h2>
+      <p>
+        We use six real student essays from the ETS
+        <a href="https://www.ets.org/pdfs/gre/sample-argument-task.pdf">Sample Argument Task</a>
+        publication. All six essays respond to the same argument prompt about Mason City's
+        riverside recreational facilities. Each essay has been scored by ETS expert raters
+        at one of the six rubric levels (1 through 6), with accompanying rater commentary
+        explaining why each score was assigned.
+      </p>
+      <p>
+        These essays are reproduced exactly as written by the original authors, including
+        any spelling errors, grammatical mistakes, and stylistic choices. This is important:
+        the models must assess the essays as they are, not as idealised versions.
+      </p>
+
+      <h2>The Models</h2>
+      <p>
+        We compare two Gemini models representing different points on the capability-cost spectrum:
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th>Model</th>
+            <th>Tier</th>
+            <th>Why Include It</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Gemini 3.1 Pro</strong></td>
+            <td>Frontier</td>
+            <td>Google's most capable model. Sets the ceiling for what current LLMs can do on this task.</td>
+          </tr>
+          <tr>
+            <td><strong>Gemini 3 Flash</strong></td>
+            <td>Lightweight</td>
+            <td>Fast and cheap. Tests whether affordable models can still produce useful assessment.</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>
+        Both models are called with temperature 0 for deterministic, reproducible results.
+      </p>
+
+      <h2>Three Assessment Dimensions</h2>
+      <p>
+        For each essay, each model produces three separate assessments. We use three
+        separate prompts rather than one combined prompt to prevent the score from
+        anchoring the feedback quality.
+      </p>
+
+      <div class="grid grid-3 mt-3">
+        <div class="card">
+          <h4>1. Rubric Score</h4>
+          <p>Score the essay 1&ndash;6 against the ETS rubric, with a justification explaining why.</p>
+        </div>
+        <div class="card">
+          <h4>2. Process Feedback</h4>
+          <p>Identify strengths and areas for improvement in the student's analytical reasoning process.</p>
+        </div>
+        <div class="card">
+          <h4>3. Next Step</h4>
+          <p>Design one specific, concrete practice task the student can complete in 15&ndash;30 minutes.</p>
+        </div>
+      </div>
+
+      <h2>What We Compare</h2>
+      <p>
+        The results page shows each essay with a three-column comparison:
+      </p>
+      <ul>
+        <li>
+          <strong>ETS Expert</strong> &mdash; the ground truth score and rater commentary.
+          ETS does not provide formative feedback or next steps, so those sections show
+          only what ETS publishes. This is precisely where the LLM value-add is visible:
+          the models provide something that expert scoring alone does not.
+        </li>
+        <li>
+          <strong>Gemini 3.1 Pro</strong> &mdash; the frontier model's score, feedback,
+          and next step.
+        </li>
+        <li>
+          <strong>Gemini 3 Flash</strong> &mdash; the lightweight model's score, feedback,
+          and next step.
+        </li>
+      </ul>
+
+      <h2>Limitations</h2>
+      <p>
+        This is a demonstration, not a validation study. Key limitations include:
+      </p>
+      <ul>
+        <li>
+          <strong>Small sample.</strong> Six essays at one score level each is sufficient
+          to illustrate the approach but insufficient for statistical claims about reliability.
+        </li>
+        <li>
+          <strong>Single prompt.</strong> All essays respond to the same argument prompt.
+          A full study would use multiple prompts to test generalisation.
+        </li>
+        <li>
+          <strong>No human evaluation of feedback quality.</strong> We compare scores
+          against ETS ground truth, but the quality of the formative feedback and next-step
+          tasks has not been independently evaluated by human experts.
+        </li>
+        <li>
+          <strong>Snapshot in time.</strong> Model capabilities change rapidly. These results
+          reflect the models available at the time of assessment and may not generalise to
+          future versions.
+        </li>
+      </ul>
+
+      <div class="note mt-4">
+        <strong>Note:</strong> The GRE Argument task was retired from the GRE General Test
+        in September 2023. We use it here because it provides the most complete public
+        dataset of expert-scored analytical writing with rater commentary.
+      </div>
+
+    </section>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <a href="index.html" class="logo" style="color: white;">AlignED</a>
+          <p>Exploring how AI aligns with educational assessment standards.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="method.html">Method</a></li>
+            <li><a href="results.html">Results</a></li>
+            <li><a href="rubric.html">Rubric</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="copyright">
+        Essay content &copy; ETS. Assessment data generated by Google Gemini models.
+        Site &copy; 2026 AlignED Research.
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

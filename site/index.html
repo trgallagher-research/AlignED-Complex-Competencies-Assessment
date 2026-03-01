@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Can LLMs Assess Complex Competencies?</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <a href="index.html" class="logo">AlignED</a>
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="method.html">Method</a>
+        <a href="results.html">Results</a>
+        <a href="rubric.html">Rubric</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Cover -->
+  <div class="container">
+    <div class="cover-title">
+      <h1>Can LLMs Assess Complex Competencies?</h1>
+      <p class="authors">A side-by-side comparison of two Gemini models assessing real student essays against ETS expert scoring</p>
+      <p class="date">AlignED Research, 2026</p>
+    </div>
+  </div>
+
+  <!-- Abstract -->
+  <div class="container">
+    <div class="abstract">
+      <h2>The Problem</h2>
+      <p>
+        Education systems increasingly want students to develop complex competencies &mdash;
+        analytical thinking, critical thinking, creative thinking &mdash; but asking teachers
+        to assess yet another set of skills on top of existing workload is unrealistic.
+        If LLMs can reliably assess student performance on complex competency tasks,
+        this assessment burden could be automated, freeing teachers to focus on teaching.
+      </p>
+      <p>
+        This project tests whether two Gemini models can match ETS expert scoring
+        on real student essays from the GRE "Analyse an Argument" task, and whether
+        they can provide useful formative feedback that ETS does not.
+      </p>
+    </div>
+  </div>
+
+  <!-- Metrics -->
+  <div class="container">
+    <section>
+      <h2 class="text-center" style="margin-top: 0;">At a Glance</h2>
+      <div class="metric-grid" id="metric-grid">
+        <div class="metric-card">
+          <div class="metric-value" id="metric-essays">6</div>
+          <div class="metric-label">Essays Assessed</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value" id="metric-levels">6</div>
+          <div class="metric-label">Score Levels (1&ndash;6)</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value" id="metric-models">2</div>
+          <div class="metric-label">Gemini Models</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value" id="metric-prompts">3</div>
+          <div class="metric-label">Assessment Dimensions</div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Navigation Cards -->
+  <div class="container">
+    <section>
+      <h2 class="text-center" style="margin-top: 0;">Explore</h2>
+      <div class="nav-cards">
+        <a href="method.html" class="nav-card">
+          <h3>Method</h3>
+          <p>Why the GRE Argument task, how we ran the assessment, and the three dimensions we evaluate.</p>
+        </a>
+        <a href="results.html" class="nav-card">
+          <h3>Results</h3>
+          <p>Side-by-side comparison viewer: see how each model scores, gives feedback, and designs next steps for each essay.</p>
+        </a>
+        <a href="rubric.html" class="nav-card">
+          <h3>Rubric</h3>
+          <p>The full ETS 6-point scoring rubric for the "Analyse an Argument" task.</p>
+        </a>
+      </div>
+    </section>
+  </div>
+
+  <!-- Why This Matters -->
+  <div class="container">
+    <section class="prose">
+      <h2 style="border-top: none; padding-top: 0;">Why This Matters</h2>
+      <p>
+        Assessing complex competencies is one of the hardest problems in education.
+        Unlike content knowledge (which can be tested with multiple-choice items),
+        analytical thinking requires evaluating the quality of a student's reasoning process &mdash;
+        their ability to identify unstated assumptions, evaluate evidence, and construct
+        logical arguments.
+      </p>
+      <p>
+        This kind of assessment is time-intensive. It requires trained human raters who
+        can reliably apply scoring rubrics. ETS employs expert raters for the GRE, but most
+        education systems cannot afford this level of investment for routine classroom use.
+      </p>
+      <p>
+        If large language models can reliably score essays against established rubrics
+        <em>and</em> provide useful formative feedback, this opens a practical pathway:
+        students get immediate, detailed feedback on their analytical thinking,
+        and teachers are freed from the assessment burden to focus on instruction.
+      </p>
+      <p>
+        This demonstration tests that possibility with real essays, real rubrics,
+        and real expert scores as ground truth.
+      </p>
+    </section>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <a href="index.html" class="logo" style="color: white;">AlignED</a>
+          <p>Exploring how AI aligns with educational assessment standards.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="method.html">Method</a></li>
+            <li><a href="results.html">Results</a></li>
+            <li><a href="rubric.html">Rubric</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="https://www.ets.org/gre/test-takers/general-test/prepare/content/analytical-writing/argument.html">ETS Argument Task</a></li>
+            <li><a href="https://github.com/trgallagher-research">GitHub</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="copyright">
+        Essay content &copy; ETS. Assessment data generated by Google Gemini models.
+        Site &copy; 2026 AlignED Research.
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

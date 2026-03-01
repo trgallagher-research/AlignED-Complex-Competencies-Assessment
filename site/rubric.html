@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rubric &mdash; Can LLMs Assess Complex Competencies?</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <a href="index.html" class="logo">AlignED</a>
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="method.html">Method</a>
+        <a href="results.html">Results</a>
+        <a href="rubric.html">Rubric</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Page Header -->
+  <div class="container">
+    <div class="page-header">
+      <h1>Scoring Rubric</h1>
+      <p class="subtitle">ETS 6-point rubric for the "Analyse an Argument" task</p>
+    </div>
+  </div>
+
+  <!-- Content -->
+  <div class="container">
+    <section class="prose">
+      <p>
+        The rubric below is the official ETS scoring guide for the GRE "Analyse an Argument"
+        task. Each level describes what a response at that score point looks like in terms of
+        analytical reasoning, development, organisation, and language use.
+      </p>
+      <p>
+        This is the rubric provided to both Gemini models in their scoring prompts. The models
+        are asked to assign a score from 1 to 6 and justify their choice against these criteria.
+      </p>
+    </section>
+
+    <section>
+      <!-- Score 6 -->
+      <div class="rubric-level">
+        <h3>
+          <span class="score-badge score-6">
+            <span class="score-number">6</span>
+          </span>
+          Outstanding
+        </h3>
+        <p>
+          Clearly identifies aspects of the argument relevant to the assigned task and
+          examines them insightfully. Develops ideas cogently, organises them logically,
+          and connects them with clear transitions. Provides compelling and thorough
+          support for its main points. Conveys ideas fluently and precisely, using
+          effective vocabulary and sentence variety. Demonstrates superior facility with
+          the conventions of standard written English (i.e., grammar, usage, and mechanics)
+          but may have minor errors.
+        </p>
+      </div>
+
+      <!-- Score 5 -->
+      <div class="rubric-level">
+        <h3>
+          <span class="score-badge score-5">
+            <span class="score-number">5</span>
+          </span>
+          Strong
+        </h3>
+        <p>
+          Clearly identifies aspects of the argument relevant to the assigned task and
+          examines them in a generally thoughtful way. Develops ideas clearly, organises
+          them logically, and connects them with appropriate transitions. Offers generally
+          thoughtful and thorough support for its main points. Conveys ideas clearly and
+          well, using appropriate vocabulary and sentence variety. Demonstrates facility
+          with the conventions of standard written English but may have minor errors.
+        </p>
+      </div>
+
+      <!-- Score 4 -->
+      <div class="rubric-level">
+        <h3>
+          <span class="score-badge score-4">
+            <span class="score-number">4</span>
+          </span>
+          Adequate
+        </h3>
+        <p>
+          Identifies and examines aspects of the argument relevant to the assigned task
+          but may also discuss some extraneous points. Develops and organises ideas
+          satisfactorily but may not connect them with transitions. Supports its main
+          points adequately but may be uneven in development. Demonstrates sufficient
+          control of language to convey ideas with reasonable clarity. Generally
+          demonstrates control of the conventions of standard written English but
+          may have some errors.
+        </p>
+      </div>
+
+      <!-- Score 3 -->
+      <div class="rubric-level">
+        <h3>
+          <span class="score-badge score-3">
+            <span class="score-number">3</span>
+          </span>
+          Limited
+        </h3>
+        <p>
+          Does not identify or examine most of the aspects of the argument relevant to
+          the assigned task, although some relevant claims of the argument are identified.
+          Mainly discusses tangential or irrelevant matters, or reasons poorly. Has limited
+          development; support for claims is thin. Is limited in the use of supporting
+          reasons or examples. Has problems in organisation and is unclear. Has occasional
+          major errors or frequent minor errors in sentence structure, usage, or mechanics
+          that can interfere with meaning.
+        </p>
+      </div>
+
+      <!-- Score 2 -->
+      <div class="rubric-level">
+        <h3>
+          <span class="score-badge score-2">
+            <span class="score-number">2</span>
+          </span>
+          Seriously Flawed
+        </h3>
+        <p>
+          Does not present a critique based on logical analysis, but may instead present
+          the writer's own views on the subject. Does not follow the directions for the
+          assigned task. Does not develop ideas, or is poorly organised. Has serious errors
+          in sentence structure, usage, or mechanics that frequently interfere with meaning.
+          Lacks analysis or support.
+        </p>
+      </div>
+
+      <!-- Score 1 -->
+      <div class="rubric-level">
+        <h3>
+          <span class="score-badge score-1">
+            <span class="score-number">1</span>
+          </span>
+          Fundamentally Deficient
+        </h3>
+        <p>
+          Provides little or no evidence of understanding the argument. Provides little
+          or no evidence of the ability to develop an organised response (i.e., is
+          extremely brief or disorganised). Has severe errors in sentence structure, usage,
+          or mechanics that persistently interfere with meaning. Lacks development entirely.
+        </p>
+      </div>
+
+      <div class="note mt-4">
+        <strong>Source:</strong> Adapted from the official ETS "Analyse an Argument" scoring guide.
+        See <a href="https://www.ets.org/gre/test-takers/general-test/prepare/content/analytical-writing/scoring.html">ETS Analytical Writing Scoring</a>.
+      </div>
+    </section>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <a href="index.html" class="logo" style="color: white;">AlignED</a>
+          <p>Exploring how AI aligns with educational assessment standards.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="method.html">Method</a></li>
+            <li><a href="results.html">Results</a></li>
+            <li><a href="rubric.html">Rubric</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="copyright">
+        Essay content &copy; ETS. Assessment data generated by Google Gemini models.
+        Site &copy; 2026 AlignED Research.
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
