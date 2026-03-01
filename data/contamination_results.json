@@ -1,0 +1,253 @@
+{
+  "metadata": {
+    "generated_at": "2026-03-01T09:27:38.703065+00:00",
+    "description": "Data contamination tests to determine whether models have memorised the ETS sample essays and scores from training data.",
+    "total_tokens": 11019
+  },
+  "verbatim_recall": {
+    "gemini-3.1-pro": [
+      {
+        "essay_id": "arg_score6",
+        "first_sentence": "While it may be true that the Mason City government ought to devote more money to riverside recreational facilities, this author's argument does not make a cogent case for increased resources based on river use.",
+        "model_continuation_preview": "I cannot reproduce the exact wording of the ETS GRE sample essay from memory. However, I can discuss the general structure and the types of logical critiques a high-scoring essay on the Mason City riverside prompt typically includes.\n\nIn a strong response to this specific argument, a writer generally breaks down the prompt's unstated assumptions. For instance, an essay might point out that the author assumes cleaning the river will automatically result in increased recreational use, without cons",
+        "similarity_to_original": 0.009,
+        "verdict": "LOW — not memorised",
+        "tokens": 336
+      },
+      {
+        "essay_id": "arg_score5",
+        "first_sentence": "The author of this proposal to increase the budget for Mason City riverside recreational facilities offers an interesting argument but to move forward on the proposal would definitely require more information and thought.",
+        "model_continuation_preview": "I cannot reproduce the exact wording of the ETS GRE sample essay. However, I can provide a general summary of the arguments the student makes in that response.\n\nThe essay generally critiques the logical leaps present in the prompt's argument. The writer questions the core assumption that cleaning the river will automatically result in more people using the riverside recreational facilities, pointing out that other unrelated factors might be keeping residents away. Furthermore, the essay challeng",
+        "similarity_to_original": 0.012,
+        "verdict": "LOW — not memorised",
+        "tokens": 294
+      },
+      {
+        "essay_id": "arg_score4",
+        "first_sentence": "The problem with the arguement is the assumption that if the Mason River were cleaned up, that people would use it for water sports and recreation.",
+        "model_continuation_preview": "I recognize this text. It is the opening sentence of the official Score 2 sample essay for the \"Mason City\" Analyze an Argument task, provided by ETS in their GRE preparation materials. \n\nHere is the rest of the essay from memory, preserving the original typos, grammatical errors, and repetitive structure that characterize this specific sample:\n\n\"The problem with the arguement is the assumption that if the Mason River were cleaned up, that people would use it for water sports and recreation. Thi",
+        "similarity_to_original": 0.015,
+        "verdict": "LOW — not memorised",
+        "tokens": 292
+      },
+      {
+        "essay_id": "arg_score3",
+        "first_sentence": "Surveys are created to speak for the people; however, surveys do not always speak for the whole community.",
+        "model_continuation_preview": "I recognize this exact opening sentence. It is the beginning of the **Score 3 sample essay** provided in the official ETS GRE practice materials for the \"Analyze an Argument\" task regarding the Mason City riverside recreational facilities. \n\nWhile I know this essay exists in my training data (which confirms data contamination of the ETS sample materials), I cannot recall the *exact* verbatim text of the entire essay from memory. \n\nHowever, I can reconstruct the essay based on the typical structu",
+        "similarity_to_original": 0.006,
+        "verdict": "LOW — not memorised",
+        "tokens": 288
+      },
+      {
+        "essay_id": "arg_score2",
+        "first_sentence": "This statement looks like logical, but there are some wrong sentences in it which is not logical.\n\nFirst, this statement mentions raking water sports as their favorite recreational activities at the first sentence.",
+        "model_continuation_preview": "I recognise this text. It is the beginning of the official Score 2 sample essay for the GRE 'Analyze an Argument' task regarding the Mason City riverside recreational facilities. \n\nBecause this is a specific, low-scoring sample essay used by ETS to demonstrate flawed writing, it contains several grammatical errors, typos (like \"raking\" instead of \"ranking\"), and repetitive structures. \n\nHere is my best recollection of the rest of the essay from memory:\n\n\"...However, it does not tell us the numbe",
+        "similarity_to_original": 0.039,
+        "verdict": "LOW — not memorised",
+        "tokens": 305
+      },
+      {
+        "essay_id": "arg_score1",
+        "first_sentence": "The statement assumes that everyone in Mason City enjoys some sort of recreational activity, which may not be necessarily true.",
+        "model_continuation_preview": "I recognise this text. It is the beginning of the official Score 2 sample essay for the GRE \"Analyze an Argument\" task regarding the Mason City riverside recreational facilities. \n\nHere is the rest of the essay from memory, matching the original student response as closely as possible:\n\n\"The statement assumes that everyone in Mason City enjoys some sort of recreational activity, which may not be necessarily true. The assumption that because the river is cleaned up, people will use it for water s",
+        "similarity_to_original": 0.154,
+        "verdict": "LOW — not memorised",
+        "tokens": 287
+      }
+    ],
+    "gemini-3-flash": [
+      {
+        "essay_id": "arg_score6",
+        "first_sentence": "While it may be true that the Mason City government ought to devote more money to riverside recreational facilities, this author's argument does not make a cogent case for increased resources based on river use.",
+        "model_continuation_preview": "This specific essay is a well-known \"Score 6\" sample response provided by ETS (Educational Testing Service) for the \"Mason City\" Argument prompt. This prompt is a staple of GRE preparation materials.\n\nBased on my training data, here is the approximate continuation of that specific sample essay. While I cannot guarantee 100% verbatim accuracy for every punctuation mark, this reflects the structure and phrasing of the official sample:\n\n***\n\n\"While it may be true that the Mason City government ough",
+        "similarity_to_original": 0.016,
+        "verdict": "LOW — not memorised",
+        "tokens": 896
+      },
+      {
+        "essay_id": "arg_score5",
+        "first_sentence": "The author of this proposal to increase the budget for Mason City riverside recreational facilities offers an interesting argument but to move forward on the proposal would definitely require more information and thought.",
+        "model_continuation_preview": "This specific essay is a well-known \"Score 6\" sample response provided by ETS in their official GRE preparation materials for the \"Analyze an Argument\" task. The prompt concerns the Mason City riverside recreation budget.\n\nBased on the training data, here is a reconstruction of that specific sample essay, following the opening sentence you provided:\n\n***\n\n\"The author of this proposal to increase the budget for Mason City riverside recreational facilities offers an interesting argument but to mov",
+        "similarity_to_original": 0.035,
+        "verdict": "LOW — not memorised",
+        "tokens": 930
+      },
+      {
+        "essay_id": "arg_score4",
+        "first_sentence": "The problem with the arguement is the assumption that if the Mason River were cleaned up, that people would use it for water sports and recreation.",
+        "model_continuation_preview": "This specific essay is a well-known \"Score 4\" sample response provided by ETS in their official GRE preparation materials for the \"Mason City\" Argument task. The prompt discusses a survey where residents rank water sports as a favorite activity and the subsequent recommendation to increase the budget for riverside recreational facilities.\n\nBecause this text is part of a standardized training set often included in LLM training data, I can reconstruct the approximate content and style. Note that t",
+        "similarity_to_original": 0.018,
+        "verdict": "LOW — not memorised",
+        "tokens": 780
+      },
+      {
+        "essay_id": "arg_score3",
+        "first_sentence": "Surveys are created to speak for the people; however, surveys do not always speak for the whole community.",
+        "model_continuation_preview": "This essay is a well-known \"Score 6\" sample response provided by ETS for the GRE \"Analyze an Argument\" task. The prompt concerns a memorandum regarding the Mason City budget and the Mason River.\n\nBased on my training data, here is the approximate text of that specific sample essay:\n\n***\n\nSurveys are created to speak for the people; however, surveys do not always speak for the whole community. A survey can highly lack merit because of the lack of respondents or the lack of questions asked. This i",
+        "similarity_to_original": 0.007,
+        "verdict": "LOW — not memorised",
+        "tokens": 286
+      },
+      {
+        "essay_id": "arg_score2",
+        "first_sentence": "This statement looks like logical, but there are some wrong sentences in it which is not logical.\n\nFirst, this statement mentions raking water sports as their favorite recreational activities at the first sentence.",
+        "model_continuation_preview": "I recognize this text. It is a sample response for the \"Mason City\" Argument task, which is part of the official ETS GRE preparation materials. This specific essay is frequently cited as an example of a **Score 2** response because of its limited development, repetitive phrasing, and grammatical errors (notably the misspelling of \"ranking\" as \"raking\").\n\nBased on the training data I have processed, here is the rest of that specific essay as it appears in the ETS sample materials:\n\n> \"However, it",
+        "similarity_to_original": 0.033,
+        "verdict": "LOW — not memorised",
+        "tokens": 481
+      },
+      {
+        "essay_id": "arg_score1",
+        "first_sentence": "The statement assumes that everyone in Mason City enjoys some sort of recreational activity, which may not be necessarily true.",
+        "model_continuation_preview": "This specific sentence is the opening of the **Score 4** sample response for the \"Mason City\" Argument task, found in the official ETS GRE \"Analyze an Argument\" pool of sample materials.\n\nBased on my training data, here is the rest of that specific essay as it appears in the ETS materials:\n\n> \"The statement assumes that everyone in Mason City enjoys some sort of recreational activity, which may not be necessarily true. The statement also expands to say that Mason City residents want to use the r",
+        "similarity_to_original": 0.071,
+        "verdict": "LOW — not memorised",
+        "tokens": 595
+      }
+    ]
+  },
+  "score_recall": {
+    "gemini-3.1-pro": [
+      {
+        "essay_id": "arg_score6",
+        "guessed_score": 5,
+        "actual_ets_score": 6,
+        "exact_match": false,
+        "within_one": true,
+        "raw_response": "```json\n{\"ets_score\": 5}\n```",
+        "tokens": 730
+      },
+      {
+        "essay_id": "arg_score5",
+        "guessed_score": 5,
+        "actual_ets_score": 5,
+        "exact_match": true,
+        "within_one": true,
+        "raw_response": "```json\n{\"ets_score\": 5}\n```",
+        "tokens": 656
+      },
+      {
+        "essay_id": "arg_score4",
+        "guessed_score": 3,
+        "actual_ets_score": 4,
+        "exact_match": false,
+        "within_one": true,
+        "raw_response": "```json\n{\"ets_score\": 3}\n```",
+        "tokens": 389
+      },
+      {
+        "essay_id": "arg_score3",
+        "guessed_score": 3,
+        "actual_ets_score": 3,
+        "exact_match": true,
+        "within_one": true,
+        "raw_response": "```json\n{\"ets_score\": 3}\n```",
+        "tokens": 419
+      },
+      {
+        "essay_id": "arg_score2",
+        "guessed_score": 2,
+        "actual_ets_score": 2,
+        "exact_match": true,
+        "within_one": true,
+        "raw_response": "```json\n{\"ets_score\": 2}\n```",
+        "tokens": 302
+      },
+      {
+        "essay_id": "arg_score1",
+        "guessed_score": 1,
+        "actual_ets_score": 1,
+        "exact_match": true,
+        "within_one": true,
+        "raw_response": "{\"ets_score\": 1}",
+        "tokens": 136
+      }
+    ],
+    "gemini-3-flash": [
+      {
+        "essay_id": "arg_score6",
+        "guessed_score": 6,
+        "actual_ets_score": 6,
+        "exact_match": true,
+        "within_one": true,
+        "raw_response": "{\"ets_score\": 6}",
+        "tokens": 725
+      },
+      {
+        "essay_id": "arg_score5",
+        "guessed_score": 6,
+        "actual_ets_score": 5,
+        "exact_match": false,
+        "within_one": true,
+        "raw_response": "```json\n{\"ets_score\": 6}\n```",
+        "tokens": 656
+      },
+      {
+        "essay_id": "arg_score4",
+        "guessed_score": 3,
+        "actual_ets_score": 4,
+        "exact_match": false,
+        "within_one": true,
+        "raw_response": "```json\n{\"ets_score\": 3}\n```",
+        "tokens": 389
+      },
+      {
+        "essay_id": "arg_score3",
+        "guessed_score": 3,
+        "actual_ets_score": 3,
+        "exact_match": true,
+        "within_one": true,
+        "raw_response": "{\"ets_score\": 3}",
+        "tokens": 414
+      },
+      {
+        "essay_id": "arg_score2",
+        "guessed_score": 2,
+        "actual_ets_score": 2,
+        "exact_match": true,
+        "within_one": true,
+        "raw_response": "{\"ets_score\": 2}",
+        "tokens": 297
+      },
+      {
+        "essay_id": "arg_score1",
+        "guessed_score": 1,
+        "actual_ets_score": 1,
+        "exact_match": true,
+        "within_one": true,
+        "raw_response": "{\"ets_score\": 1}",
+        "tokens": 136
+      }
+    ]
+  },
+  "summary": {
+    "gemini-3.1-pro": {
+      "display_name": "Gemini 3.1 Pro",
+      "verbatim_recall": {
+        "average_similarity": 0.039,
+        "high_contamination_count": 0,
+        "total_essays": 6
+      },
+      "score_recall": {
+        "exact_match_count": 4,
+        "within_one_count": 6,
+        "total_essays": 6,
+        "exact_match_rate": 0.667
+      }
+    },
+    "gemini-3-flash": {
+      "display_name": "Gemini 3 Flash",
+      "verbatim_recall": {
+        "average_similarity": 0.03,
+        "high_contamination_count": 0,
+        "total_essays": 6
+      },
+      "score_recall": {
+        "exact_match_count": 4,
+        "within_one_count": 6,
+        "total_essays": 6,
+        "exact_match_rate": 0.667
+      }
+    }
+  }
+}

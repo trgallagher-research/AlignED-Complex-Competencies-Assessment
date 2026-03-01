@@ -154,11 +154,104 @@
         </li>
       </ul>
 
+      <h2 id="data-contamination">Data Contamination</h2>
+      <p>
+        The ETS sample essays used in this project have been publicly available online
+        for years. They are reproduced on dozens of GRE preparation websites. This means
+        the essays and their scores were almost certainly present in the models' training
+        data. Before interpreting the scoring results, we need to understand whether the
+        models are genuinely evaluating the essays or simply recalling memorised scores.
+      </p>
+      <p>
+        We ran two contamination tests on both models:
+      </p>
+
+      <h3>Test 1: Verbatim Recall</h3>
+      <p>
+        We gave each model the first sentence of each essay and asked it to reproduce
+        the rest from memory. If a model can reconstruct the essay word-for-word, it
+        has memorised the text.
+      </p>
+      <p>
+        <strong>Result:</strong> Neither model could reproduce any essay. Average text
+        similarity was below 4% for both models. However, both models <em>recognised</em>
+        the essays as ETS sample materials. Gemini 3.1 Pro responded with phrases like
+        "I recognize this text" and correctly identified which score level some essays
+        belonged to. Gemini 3 Flash described them as "a well-known sample response
+        provided by ETS." The models know <em>about</em> these essays even though they
+        cannot reproduce them verbatim.
+      </p>
+
+      <h3>Test 2: Score Recall</h3>
+      <p>
+        We gave each model the essay text without the scoring rubric and asked: "What
+        score did ETS assign this essay?" If the model knows the answer, it has seen
+        the scored version in training.
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th>Model</th>
+            <th>Exact Matches</th>
+            <th>Within 1 Point</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Gemini 3.1 Pro</td>
+            <td>4 / 6 (67%)</td>
+            <td>6 / 6 (100%)</td>
+          </tr>
+          <tr>
+            <td>Gemini 3 Flash</td>
+            <td>4 / 6 (67%)</td>
+            <td>6 / 6 (100%)</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>
+        Both models recalled the ETS score within 1 point for every essay, and got
+        4 out of 6 exactly right &mdash; without seeing the rubric. This is strong
+        evidence that the essays and their scores were in the training data.
+      </p>
+
+      <h3>What This Means</h3>
+      <p>
+        The scoring accuracy reported on the <a href="results.html">results page</a>
+        is likely inflated by data contamination. When both models score essays
+        within 1 point of ETS on every essay, we cannot distinguish between two
+        explanations:
+      </p>
+      <ol>
+        <li>The models genuinely understand the rubric and can apply it correctly.</li>
+        <li>The models have memorised (or partially memorised) the ETS scores and
+          are recalling them.</li>
+      </ol>
+      <p>
+        The truth is probably a mixture of both. The models clearly have some
+        analytical capability &mdash; the feedback and next-step outputs demonstrate
+        genuine understanding of essay quality, not just score retrieval. But the
+        scoring accuracy specifically cannot be trusted at face value on these essays.
+      </p>
+      <p>
+        <strong>To validate the scoring claims, the next step is to collect fresh
+        essays that were not publicly available before the models' training cutoff,
+        have them scored by trained human raters, and re-run the assessment.</strong>
+        If the models maintain similar accuracy on unseen essays, the contamination
+        concern is addressed. If accuracy drops sharply, the current results were
+        inflated.
+      </p>
+
       <h2>Limitations</h2>
       <p>
-        This is a demonstration, not a validation study. Key limitations include:
+        This is a proof-of-concept, not a validation study. Key limitations include:
       </p>
       <ul>
+        <li>
+          <strong>Data contamination.</strong> The ETS sample essays were almost certainly
+          in both models' training data. Scoring accuracy on these essays is likely
+          inflated. See the contamination analysis above.
+        </li>
         <li>
           <strong>Small sample.</strong> Six essays at one score level each is sufficient
           to illustrate the approach but insufficient for statistical claims about reliability.
