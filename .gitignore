@@ -22,5 +22,9 @@ venv/
 .DS_Store
 Thumbs.db
 
+# Large data files
+eval/persuade_data/persuade_train.csv
+eval/persuade_data/*.docx
+
 # Claude Code
 .claude/

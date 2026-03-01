@@ -1,8 +1,9 @@
 /**
  * Complex Competencies Assessment — Comparison Viewer
  *
- * Loads assessments.json and renders the side-by-side comparison
- * between ETS expert scoring and two Gemini model assessments.
+ * Loads assessment data and renders the side-by-side comparison
+ * between expert scoring and two Gemini model assessments.
+ * Supports both ETS and PERSUADE datasets.
  */
 
 /* Score level labels for display */
@@ -16,41 +17,48 @@ const SCORE_LABELS = {
 };
 
 /* Global state */
-let assessmentData = null;
+let etsData = null;
+let persuadeData = null;
+let currentDataset = 'ets';
 let currentEssayId = null;
 
 
 /**
  * Initialise the comparison viewer.
- * Loads assessments.json and sets up the essay selector buttons.
+ * Loads both datasets and sets up the UI.
  */
 document.addEventListener('DOMContentLoaded', function() {
-  loadAssessmentData();
+  loadAllData();
 });
 
 
 /**
- * Load assessment data from the JSON file.
- * Tries ../data/assessments.json (relative to site/).
+ * Load both ETS and PERSUADE assessment data.
  */
-function loadAssessmentData() {
-  fetch('../data/assessments.json')
+function loadAllData() {
+  var etsPromise = fetch('../data/assessments.json')
     .then(function(response) {
-      if (!response.ok) {
-        throw new Error('Could not load assessments.json (HTTP ' + response.status + ')');
-      }
+      if (!response.ok) throw new Error('Could not load assessments.json');
+      return response.json();
+    });
+
+  var persuadePromise = fetch('../data/persuade_assessments.json')
+    .then(function(response) {
+      if (!response.ok) throw new Error('Could not load persuade_assessments.json');
       return response.json();
     })
-    .then(function(data) {
-      assessmentData = data;
-      hideLoading();
-      buildEssaySelector();
-      buildSummaryStats();
+    .catch(function() {
+      /* PERSUADE data is optional — site works without it */
+      return null;
+    });
 
-      /* Auto-select the first essay */
-      if (data.essays && data.essays.length > 0) {
-        selectEssay(data.essays[0].id);
-      }
+  Promise.all([etsPromise, persuadePromise])
+    .then(function(results) {
+      etsData = results[0];
+      persuadeData = results[1];
+      hideLoading();
+      buildDatasetSelector();
+      switchDataset('ets');
     })
     .catch(function(error) {
       showError(
@@ -63,24 +71,120 @@ function loadAssessmentData() {
 
 
 /**
+ * Build the dataset selector tabs (ETS / PERSUADE).
+ * Inserted before the essay selector.
+ */
+function buildDatasetSelector() {
+  var selectorContainer = document.getElementById('essay-selector');
+  if (!selectorContainer) return;
+
+  /* Find or create the dataset toggle container */
+  var parent = selectorContainer.closest('.essay-selector');
+  if (!parent) return;
+
+  var toggle = document.createElement('div');
+  toggle.className = 'dataset-toggle';
+  toggle.id = 'dataset-toggle';
+
+  var etsBtn = document.createElement('button');
+  etsBtn.className = 'dataset-btn active';
+  etsBtn.setAttribute('data-dataset', 'ets');
+  etsBtn.innerHTML = '<strong>ETS</strong> <span>GRE Argument (6 essays)</span>';
+  etsBtn.addEventListener('click', function() { switchDataset('ets'); });
+  toggle.appendChild(etsBtn);
+
+  if (persuadeData) {
+    var persuadeBtn = document.createElement('button');
+    persuadeBtn.className = 'dataset-btn';
+    persuadeBtn.setAttribute('data-dataset', 'persuade');
+    persuadeBtn.innerHTML = '<strong>PERSUADE</strong> <span>Student essays (12 essays)</span>';
+    persuadeBtn.addEventListener('click', function() { switchDataset('persuade'); });
+    toggle.appendChild(persuadeBtn);
+  }
+
+  /* Insert before the essay selector heading */
+  parent.insertBefore(toggle, parent.firstChild);
+}
+
+
+/**
+ * Switch between ETS and PERSUADE datasets.
+ *
+ * @param {string} dataset - Either 'ets' or 'persuade'.
+ */
+function switchDataset(dataset) {
+  currentDataset = dataset;
+  currentEssayId = null;
+
+  /* Update toggle button states */
+  document.querySelectorAll('.dataset-btn').forEach(function(btn) {
+    btn.classList.toggle('active', btn.getAttribute('data-dataset') === dataset);
+  });
+
+  /* Rebuild essay selector for this dataset */
+  buildEssaySelector();
+  buildSummaryStats();
+
+  /* Auto-select the first essay */
+  var data = getActiveData();
+  if (data && data.essays && data.essays.length > 0) {
+    selectEssay(data.essays[0].id);
+  }
+}
+
+
+/**
+ * Get the currently active dataset object.
+ *
+ * @returns {Object} The active assessment data.
+ */
+function getActiveData() {
+  return currentDataset === 'persuade' ? persuadeData : etsData;
+}
+
+
+/**
+ * Get the ground truth score for an essay.
+ * ETS uses 'ets_score', PERSUADE uses 'human_score'.
+ *
+ * @param {Object} essay - The essay object.
+ * @returns {number} The ground truth score.
+ */
+function getGroundTruthScore(essay) {
+  return essay.ets_score || essay.human_score;
+}
+
+
+/**
  * Build the essay selector buttons, grouped by score level.
  */
 function buildEssaySelector() {
   var container = document.getElementById('essay-selector');
-  if (!container || !assessmentData) return;
+  if (!container) return;
+
+  var data = getActiveData();
+  if (!data) return;
 
   container.innerHTML = '';
 
-  /* Sort essays by ETS score descending (6 down to 1) */
-  var sorted = assessmentData.essays.slice().sort(function(a, b) {
-    return b.ets_score - a.ets_score;
+  /* Sort essays by score descending (6 down to 1) */
+  var sorted = data.essays.slice().sort(function(a, b) {
+    return getGroundTruthScore(b) - getGroundTruthScore(a);
   });
 
   sorted.forEach(function(essay) {
+    var score = getGroundTruthScore(essay);
     var btn = document.createElement('button');
     btn.className = 'essay-btn';
     btn.setAttribute('data-essay-id', essay.id);
-    btn.textContent = 'Score ' + essay.ets_score;
+
+    /* For PERSUADE, show a/b suffix since there are 2 per level */
+    var label = 'Score ' + score;
+    if (essay.id.match(/_[ab]$/)) {
+      label += essay.id.slice(-2).toUpperCase().replace('_', ' ');
+    }
+    btn.textContent = label;
+
     btn.addEventListener('click', function() {
       selectEssay(essay.id);
     });
@@ -95,12 +199,13 @@ function buildEssaySelector() {
  * @param {string} essayId - The essay ID to display.
  */
 function selectEssay(essayId) {
-  if (!assessmentData) return;
+  var data = getActiveData();
+  if (!data) return;
 
   currentEssayId = essayId;
 
   /* Find the essay data */
-  var essay = assessmentData.essays.find(function(e) {
+  var essay = data.essays.find(function(e) {
     return e.id === essayId;
   });
   if (!essay) return;
@@ -111,30 +216,37 @@ function selectEssay(essayId) {
   });
 
   /* Display the essay */
-  displayEssay(essay);
+  displayEssay(essay, data);
 
   /* Display the comparison columns */
-  displayComparison(essay);
+  displayComparison(essay, data);
 }
 
 
 /**
  * Display the essay text and prompt.
  *
- * @param {Object} essay - The essay object from assessments.json.
+ * @param {Object} essay - The essay object.
+ * @param {Object} data - The active dataset.
  */
-function displayEssay(essay) {
+function displayEssay(essay, data) {
   var title = document.getElementById('essay-title');
   var prompt = document.getElementById('essay-prompt');
   var promptText = document.getElementById('essay-prompt-text');
   var textContainer = document.getElementById('essay-text-container');
   var essayText = document.getElementById('essay-text');
 
-  title.textContent = 'ETS Score ' + essay.ets_score + ' — ' + SCORE_LABELS[essay.ets_score];
+  var score = getGroundTruthScore(essay);
+  var source = currentDataset === 'persuade' ? 'Human' : 'ETS';
+  title.textContent = source + ' Score ' + score + ' — ' + SCORE_LABELS[score];
 
-  /* Show the argument prompt */
+  /* Show the prompt */
   prompt.style.display = 'block';
-  promptText.textContent = assessmentData.metadata.argument_prompt;
+  if (currentDataset === 'persuade') {
+    promptText.textContent = data.metadata.prompt_text;
+  } else {
+    promptText.textContent = data.metadata.argument_prompt;
+  }
 
   /* Show the essay text */
   textContainer.style.display = 'block';
@@ -143,65 +255,82 @@ function displayEssay(essay) {
 
 
 /**
- * Display the three-column comparison (ETS, Frontier, Lightweight).
+ * Display the three-column comparison (Expert, Frontier, Lightweight).
  *
- * @param {Object} essay - The essay object from assessments.json.
+ * @param {Object} essay - The essay object.
+ * @param {Object} data - The active dataset.
  */
-function displayComparison(essay) {
+function displayComparison(essay, data) {
   var grid = document.getElementById('comparison-grid');
   grid.innerHTML = '';
 
-  /* Column 1: ETS Expert */
-  grid.appendChild(buildETSColumn(essay));
+  /* Column 1: Expert ground truth */
+  grid.appendChild(buildExpertColumn(essay));
 
   /* Column 2 & 3: Model assessments */
-  var modelKeys = Object.keys(assessmentData.metadata.models);
+  var modelKeys = Object.keys(data.metadata.models);
   modelKeys.forEach(function(modelKey) {
     var assessment = essay.assessments[modelKey];
     if (assessment) {
-      grid.appendChild(buildModelColumn(assessment, essay.ets_score));
+      grid.appendChild(buildModelColumn(assessment, getGroundTruthScore(essay)));
     }
   });
 }
 
 
 /**
- * Build the ETS expert column.
+ * Build the expert/ground truth column.
+ * For ETS: shows score + rater commentary.
+ * For PERSUADE: shows score only (no individual rater commentary available).
  *
  * @param {Object} essay - The essay object.
  * @returns {HTMLElement} The column element.
  */
-function buildETSColumn(essay) {
+function buildExpertColumn(essay) {
   var col = document.createElement('div');
   col.className = 'comparison-column ets';
+
+  var score = getGroundTruthScore(essay);
+  var isPersuade = currentDataset === 'persuade';
 
   /* Header */
   var header = document.createElement('div');
   header.className = 'comparison-column-header';
   header.innerHTML =
-    '<h4>ETS Expert</h4>' +
+    '<h4>' + (isPersuade ? 'Human Rater' : 'ETS Expert') + '</h4>' +
     '<span class="tier-label">Ground Truth</span>';
   col.appendChild(header);
 
   /* Score badge */
-  col.appendChild(buildScoreBadge(essay.ets_score));
+  col.appendChild(buildScoreBadge(score));
 
-  /* Rater commentary */
+  /* Commentary (ETS only) or info note (PERSUADE) */
   var commentary = document.createElement('div');
   commentary.className = 'assessment-section';
-  commentary.innerHTML =
-    '<div class="assessment-section-label">Rater Commentary</div>' +
-    '<p>' + escapeHtml(essay.ets_commentary) + '</p>';
+
+  if (isPersuade) {
+    commentary.innerHTML =
+      '<div class="assessment-section-label">Scoring Information</div>' +
+      '<p>Scored by trained human raters using the PERSUADE/ASAP 6-point holistic rubric. ' +
+      'Individual rater commentary is not available for PERSUADE essays.</p>' +
+      '<p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem;">' +
+      'Word count: ' + (essay.word_count || '—') + '</p>';
+  } else {
+    commentary.innerHTML =
+      '<div class="assessment-section-label">Rater Commentary</div>' +
+      '<p>' + escapeHtml(essay.ets_commentary) + '</p>';
+  }
   col.appendChild(commentary);
 
-  /* No feedback or next step from ETS */
+  /* No feedback from expert raters */
   var noFeedback = document.createElement('div');
   noFeedback.className = 'assessment-section';
   noFeedback.innerHTML =
     '<div class="assessment-section-label">Formative Feedback</div>' +
     '<p style="color: var(--text-muted); font-style: italic; font-size: 0.85rem;">' +
-    'ETS provides summative scoring and rater commentary only. ' +
-    'No formative feedback or next-step tasks are included.' +
+    (isPersuade
+      ? 'Human raters provide scores only. No formative feedback or next-step tasks are included.'
+      : 'ETS provides summative scoring and rater commentary only. No formative feedback or next-step tasks are included.') +
     '</p>';
   col.appendChild(noFeedback);
 
@@ -213,10 +342,10 @@ function buildETSColumn(essay) {
  * Build a model assessment column.
  *
  * @param {Object} assessment - The model assessment object.
- * @param {number} etsScore - The ETS ground truth score.
+ * @param {number} groundTruthScore - The expert ground truth score.
  * @returns {HTMLElement} The column element.
  */
-function buildModelColumn(assessment, etsScore) {
+function buildModelColumn(assessment, groundTruthScore) {
   var tierClass = assessment.model_tier === 'frontier' ? 'frontier' : 'lightweight';
   var col = document.createElement('div');
   col.className = 'comparison-column ' + tierClass;
@@ -236,7 +365,7 @@ function buildModelColumn(assessment, etsScore) {
   /* Add match indicator */
   var matchSpan = document.createElement('span');
   matchSpan.className = 'score-match';
-  var diff = Math.abs(modelScore - etsScore);
+  var diff = Math.abs(modelScore - groundTruthScore);
   if (diff === 0) {
     matchSpan.classList.add('exact');
     matchSpan.textContent = 'Exact match';
@@ -320,10 +449,11 @@ function buildScoreBadge(score) {
 
 
 /**
- * Build summary statistics section from the assessment data.
+ * Build summary statistics section from the active dataset.
  */
 function buildSummaryStats() {
-  if (!assessmentData || !assessmentData.summary) return;
+  var data = getActiveData();
+  if (!data || !data.summary) return;
 
   var container = document.getElementById('summary-stats');
   var grid = document.getElementById('stats-grid');
@@ -332,7 +462,11 @@ function buildSummaryStats() {
   container.style.display = 'block';
   grid.innerHTML = '';
 
-  var summary = assessmentData.summary;
+  var summary = data.summary;
+
+  /* Dataset label */
+  var datasetLabel = currentDataset === 'persuade' ? 'PERSUADE 2.0' : 'ETS';
+  addStat(grid, datasetLabel, 'Dataset');
 
   /* Total cost */
   addStat(grid, '$' + summary.total_cost_usd.toFixed(2), 'Total Cost');
@@ -344,7 +478,7 @@ function buildSummaryStats() {
   var modelKeys = Object.keys(summary.per_model);
   modelKeys.forEach(function(key) {
     var model = summary.per_model[key];
-    var displayName = assessmentData.metadata.models[key].display_name;
+    var displayName = data.metadata.models[key].display_name;
 
     addStat(
       grid,

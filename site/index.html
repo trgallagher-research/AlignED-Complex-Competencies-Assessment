@@ -48,9 +48,10 @@
         this assessment burden could be automated, freeing teachers to focus on teaching.
       </p>
       <p>
-        This proof-of-concept tests whether two Gemini models can match ETS expert scoring
-        on real student essays from the GRE "Analyse an Argument" task, and whether
-        they can provide useful formative feedback that ETS does not. A
+        This proof-of-concept tests whether two Gemini models can match expert scoring
+        on real student essays, and whether they can provide useful formative feedback
+        that expert raters do not. We test on ETS-scored GRE essays and validate on
+        PERSUADE 2.0 essays (less likely to be in training data). A
         <a href="method.html#data-contamination">contamination analysis</a> examines
         whether the models are genuinely evaluating or partly recalling memorised scores.
       </p>
@@ -63,12 +64,12 @@
       <h2 class="text-center" style="margin-top: 0;">At a Glance</h2>
       <div class="metric-grid" id="metric-grid">
         <div class="metric-card">
-          <div class="metric-value" id="metric-essays">6</div>
+          <div class="metric-value" id="metric-essays">18</div>
           <div class="metric-label">Essays Assessed</div>
         </div>
         <div class="metric-card">
-          <div class="metric-value" id="metric-levels">6</div>
-          <div class="metric-label">Score Levels (1&ndash;6)</div>
+          <div class="metric-value" id="metric-datasets">2</div>
+          <div class="metric-label">Datasets (ETS + PERSUADE)</div>
         </div>
         <div class="metric-card">
           <div class="metric-value" id="metric-models">2</div>

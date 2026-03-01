@@ -508,6 +508,48 @@ footer .container { max-width: var(--wide-width); }
    ========================================================================== */
 
 /* ── Essay Selector ── */
+/* Dataset toggle (ETS / PERSUADE) */
+.dataset-toggle {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.dataset-btn {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  background: var(--background);
+  border: 2px solid var(--border);
+  border-radius: 8px;
+  cursor: pointer;
+  text-align: center;
+  transition: all 0.2s;
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.dataset-btn strong {
+  display: block;
+  font-size: 1rem;
+  color: var(--text);
+}
+
+.dataset-btn span {
+  font-size: 0.8rem;
+}
+
+.dataset-btn:hover {
+  border-color: var(--accent);
+}
+
+.dataset-btn.active {
+  border-color: var(--accent);
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
 .essay-selector {
   background: var(--surface);
   border: 1px solid var(--border);

@@ -1,0 +1,956 @@
+{
+  "metadata": {
+    "generated_at": "2026-03-01T12:40:24.705271+00:00",
+    "dataset": "PERSUADE 2.0 Corpus",
+    "dataset_citation": "PERSUADE 2.0 Corpus (Crossley et al., 2024)",
+    "prompt_name": "Seeking multiple opinions",
+    "prompt_text": "When people ask for advice, they sometimes talk to more than one person. Explain why seeking multiple opinions can help someone make a better choice. Use specific details and examples in your response.",
+    "rubric": "PERSUADE/ASAP 6-point holistic scoring",
+    "models": {
+      "gemini-3.1-pro": {
+        "display_name": "Gemini 3.1 Pro",
+        "model_id": "gemini-3.1-pro-preview",
+        "tier": "frontier"
+      },
+      "gemini-3-flash": {
+        "display_name": "Gemini 3 Flash",
+        "model_id": "gemini-3-flash-preview",
+        "tier": "lightweight"
+      }
+    },
+    "total_essays": 12
+  },
+  "essays": [
+    {
+      "id": "persuade_score1_a",
+      "human_score": 1,
+      "essay_text": "when you ask for advice for people's help you might want to ask more than one person. If you ask more people you can get the same pr different responses from the people. you had seen a cute girl but you don't know what to do so you need some help to make something and you need advice on how to make it.\n\nLet's say that your in a small town but you just move here and you son had seen a cute girl so he ask he's dad if he knew any advice for him to make a move. He's dad had some good advice but the son want more advice like who do I get her to like me back so we went to get some more advice from is family. The son went to is grandpa first then is uncle and they both said the same thing to but the his dad's advice was totally different. The second week of school the son had had seen her again probably because she is in his class the day went on and on then the school day's over and the boy went home. Before the boy left the school a different girl came up to him but he rejected her and carried his day back home and told his dad what happened at school. the dad's son sawed his younger brother who is one year younger than him but he sawed him crying so he ask him what had happen at school and the brother told him.\n\nSo the brother told his younger brother that his girlfriend just broke up with him and said that the girl that ask you out was my girlfriend. None of this would have happened if you staid in your grade and stayed of moving up two grades and almost taking my girlfriend. The younger brother told that he said no to her and wanted a other girl but not her because he knew that his younger brother was dating her for the past few years. Three years later the brothers are in the same school but different grade the older brother is now one grade above than the younger brother and the younger brother got the girl he had a crush on.\n\nwhen the two brothers got really old and they had to use wheel chairs to get where their going the brothers still had their girlfriends. But the younger brother got married and the other brother did't because his girl died in a hospital from smoking. Then the older brother died from a car crash by a drunk driver on the interstate and is younger and only brother was very sad when he died so now he is the only boy left in the family besies the dad and uncle oh and the grandpa died to because of age. The young son lived in till he got the age of 56 and his wife died at the age of 54 very sad time at lest they are in one big grave with rest of the family.",
+      "word_count": 507,
+      "assessments": {
+        "gemini-3.1-pro": {
+          "model_key": "gemini-3.1-pro",
+          "model_display_name": "Gemini 3.1 Pro",
+          "model_tier": "frontier",
+          "essay_id": "persuade_score1_a",
+          "scoring": {
+            "score": 2,
+            "justification": "The essay develops a seriously limited point of view, initially addressing the prompt but quickly losing focus to present an inappropriate and rambling narrative about two brothers. The response is poorly organized and lacks coherence as a persuasive text, completely abandoning the topic of seeking advice in the second half. Additionally, the writing displays very little facility with language, containing frequent and serious errors in grammar and usage (\"he's dad,\" \"sawed,\" \"staid\") that obscure meaning."
+          },
+          "feedback": {
+            "strengths": [
+              "You did a great job coming up with a specific, real-world scenario (asking family members for relationship advice) to try and answer the prompt. Using examples is a key part of persuasive and explanatory writing!",
+              "In your introduction, you clearly state a valid reason for seeking multiple opinions: 'you can get the same or different responses.' Recognizing that different perspectives yield different answers is a great starting point for an argument.",
+              "You show strong creativity and a clear writing voice. You included a lot of details about the characters' lives and family dynamics, which shows you can write with imagination and keep the reader engaged."
+            ],
+            "areas_for_improvement": [
+              "Staying focused on the prompt: Your essay turns into a creative, fictional story about the brothers' lives, aging, and tragic events, which distracts from the main topic. To strengthen your writing, make sure every paragraph connects back to explaining *why* getting multiple opinions helps someone make a better choice.",
+              "Connecting the example to the argument: You mention that the dad, grandpa, and uncle gave different advice, but you don't explain *how* this helped the boy. Next time, explain exactly what the advice was and how comparing those different opinions led to a successful decision.",
+              "Structuring an explanatory essay: Instead of writing a story from beginning to end, try organizing your essay by reasons. For example, your body paragraphs could each focus on a different benefit of asking multiple people (like getting new ideas or avoiding mistakes), using short examples to prove each point rather than one long narrative."
+            ]
+          },
+          "next_step": {
+            "task_title": "Reasons, Not Stories: Answering the Prompt",
+            "task_description": "First, write down three distinct reasons why asking multiple people for advice is helpful, without inventing any fictional characters. Then, choose your best reason and write one paragraph explaining exactly how this reason helps someone make a better choice.",
+            "target_skill": "Addressing the prompt by writing persuasive reasons instead of narrative stories"
+          },
+          "metadata": {
+            "prompt_tokens": 2988,
+            "completion_tokens": 551,
+            "total_tokens": 3539,
+            "cost_usd": 0.00649,
+            "total_latency_ms": 89480.6
+          }
+        },
+        "gemini-3-flash": {
+          "model_key": "gemini-3-flash",
+          "model_display_name": "Gemini 3 Flash",
+          "model_tier": "lightweight",
+          "essay_id": "persuade_score1_a",
+          "scoring": {
+            "score": 1,
+            "justification": "The essay fails to develop a viable point of view on the prompt, quickly abandoning the explanatory task to tell a disjointed narrative that is largely irrelevant to the benefits of seeking advice. The organization is incoherent, shifting from a brief mention of advice to a family saga involving car crashes and deaths that lacks any logical connection to the topic. Additionally, the writing contains pervasive errors in grammar, spelling, and mechanics—such as 'sawed' for 'saw' and 'besies' for 'besides'—which persistently interfere with the meaning."
+          },
+          "feedback": {
+            "strengths": [
+              "You established a clear central claim in your introduction: that seeking multiple opinions allows a person to compare 'the same or different responses' to help them decide.",
+              "You attempted to use a concrete scenario—a son seeking dating advice from his father, grandfather, and uncle—to illustrate how different people can provide varying perspectives on the same problem.",
+              "You showed a strong ability to develop a detailed narrative with characters and a sequence of events, which helps provide a specific context for the advice-seeking process."
+            ],
+            "areas_for_improvement": [
+              "Maintain focus on the persuasive goal: The essay shifts from an argument about advice into a long narrative about family history and life events. Ensure that every paragraph directly supports the idea that multiple opinions lead to better choices.",
+              "Explain the 'how' and 'why': While you mention the son received different advice, you should explain how comparing those specific pieces of advice helped him make a smarter decision than if he had only listened to one person.",
+              "Strengthen your conclusion: Instead of ending with the life stories of the characters, use your final paragraph to summarize your main points and remind the reader why seeking multiple perspectives is a valuable strategy for making choices."
+            ]
+          },
+          "next_step": {
+            "task_title": "The 'No-Story' Argument Builder",
+            "task_description": "Identify one specific reason why getting multiple opinions is helpful (e.g., 'learning about new ideas you didn't think of'). Write a 5-sentence paragraph explaining this reason using the 'Point-Evidence-Explain' structure: state your reason, provide a real-life example of a situation where this applies, and explain how that leads to a better choice without telling a fictional story with characters.",
+            "target_skill": "Maintaining focus on persuasive purpose and avoiding narrative drift."
+          },
+          "metadata": {
+            "prompt_tokens": 2988,
+            "completion_tokens": 528,
+            "total_tokens": 3516,
+            "cost_usd": 0.00051,
+            "total_latency_ms": 27633.8
+          }
+        }
+      }
+    },
+    {
+      "id": "persuade_score1_b",
+      "human_score": 1,
+      "essay_text": "Better choice\n\nWould you to make better choice for you , to make better life to work hard study ask teacher for help.\n\nIf you suggests with something you can someone to help you what the problems.\n\nLearn good education will your brain getting big and very smart person that you already learn.\n\nIf you work hard having a job you earned the money that have a more money that you were saving money, don't wasted the money.\n\nBetter to be good role model most people try control themselves like if you were having a problem about you emotional can't control, ask your freinds or family help better control.\n\nYou can't just stay home and doing nothing only on your phone all day.\n\nThe best way is hang out with your friend is will make more energy and enjoy yourself laughs, talking and more happiest emotional.\n\nIf you were sick and not feel well just stay home for 24 hour will make you feel better.\n\nThe person can't take care of themselves you can go to.\n\nThe doctors will help you better and healthy.\n\nMake better situation that which way is better for you like when go to food store buy something you need.\n\nWhen you find the food path and you don't know which food is good for junk food or healthy food.\n\nWhen you finish the school and when teacher gave you an homework that due.\n\nWhen your friend ask you want to hang out for party and you don't know which one is right thing to do.\n\nIf the person that you don't know they want to help their work that will make better situation so they really think that you are friendly person ever seen.\n\nWhen you have families dinner together and some families won't give your food because you're older enough to do yourself just help yourself you don't need your parent give food.\n\nMake better choice is good for you to be better yourself.\n\nIf you change your better life will be easy not hard well maybe is hard for to make better decide. ",
+      "word_count": 332,
+      "assessments": {
+        "gemini-3.1-pro": {
+          "model_key": "gemini-3.1-pro",
+          "model_display_name": "Gemini 3.1 Pro",
+          "model_tier": "frontier",
+          "essay_id": "persuade_score1_b",
+          "scoring": {
+            "score": 1,
+            "justification": "The essay fails to develop a viable point of view on the prompt, completely missing the topic of seeking multiple opinions and instead listing disjointed scenarios about making general life choices. It is highly disorganised, consisting of a series of unconnected sentences that result in an incoherent response. Furthermore, pervasive errors in grammar, usage, and sentence structure ('Learn good education will your brain getting big') persistently interfere with meaning, demonstrating a lack of basic writing mastery."
+          },
+          "feedback": {
+            "strengths": [
+              "You included several relatable, real-life examples of times when people have to make tough choices, like deciding between doing homework or going to a party, or choosing between healthy food and junk food. Using real-world scenarios is a great way to help your reader connect to your topic!",
+              "You successfully identified that we can turn to others for help when we face challenges. For example, you mentioned asking friends or family for help with emotional control, and going to a doctor when sick. This shows you understand the value of getting outside advice.",
+              "You wrapped up your essay with a clear concluding thought about how making better choices can lead to a better life. This gives your writing a positive, encouraging tone and leaves the reader with a clear final message."
+            ],
+            "areas_for_improvement": [
+              "The prompt specifically asks why seeking *multiple opinions* (asking more than one person) helps us make better choices. To strengthen your argument, try to focus your essay on how getting advice from two or three different people gives us a better perspective than just deciding alone.",
+              "You have great examples of choices (like the homework vs. party example), but you stop before explaining the 'why'. When you introduce a scenario, add a sentence or two explaining *how* asking for advice in that specific situation helps someone figure out the right thing to do.",
+              "Right now, your essay reads a bit like a list of separate sentences. To make your argument more persuasive and organized, try grouping your related ideas together into larger paragraphs. For example, you could put all your ideas about asking for help with health into one paragraph, and your ideas about school and friends into another."
+            ]
+          },
+          "next_step": {
+            "task_title": "The 'Two Opinions' Scenario: Answering the Prompt",
+            "task_description": "Read this scenario: 'You are trying to decide whether to get a part-time job after school.' First, write one sentence showing what advice a parent would give you, and a second sentence showing what different advice a friend would give you. Finally, write one sentence explaining how hearing BOTH of these opinions helps you make a better decision than just asking one person.",
+            "target_skill": "Prompt adherence (staying on topic by focusing specifically on the value of multiple opinions rather than listing general good choices)"
+          },
+          "metadata": {
+            "prompt_tokens": 2526,
+            "completion_tokens": 611,
+            "total_tokens": 3137,
+            "cost_usd": 0.006213,
+            "total_latency_ms": 66549.7
+          }
+        },
+        "gemini-3-flash": {
+          "model_key": "gemini-3-flash",
+          "model_display_name": "Gemini 3 Flash",
+          "model_tier": "lightweight",
+          "essay_id": "persuade_score1_b",
+          "scoring": {
+            "score": 1,
+            "justification": "The essay fails to address the core of the prompt regarding the value of seeking multiple opinions, instead offering a disjointed list of general life advice. It lacks a coherent organizational structure and contains pervasive errors in grammar and sentence structure that persistently interfere with the reader's understanding. These flaws demonstrate a lack of mastery in critical thinking and language facility, aligning with the Score 1 criteria."
+          },
+          "feedback": {
+            "strengths": [
+              "You have brainstormed a wide variety of real-life scenarios where making a choice is important, such as managing money, choosing between healthy and junk food, and balancing schoolwork with social invitations.",
+              "You successfully identified several different types of people who can offer guidance, including teachers, doctors, family members, and friends, which shows you understand that different problems require different kinds of expertise.",
+              "You maintain a consistent focus on the positive outcome of seeking help, emphasizing that the goal is to 'make better choice' and 'be better yourself,' which establishes a clear purpose for your writing."
+            ],
+            "areas_for_improvement": [
+              "The prompt asks specifically why seeking *multiple* opinions is helpful. To strengthen your argument, try to explain why hearing from two or three different people is better than just asking one person. For example, how might a teacher's advice and a parent's advice differ when you are deciding about a party?",
+              "Your essay currently reads like a list of different ideas. You can improve the organization by grouping similar examples together into paragraphs—for instance, one paragraph about health choices (doctors and food) and another about social choices (friends and parties).",
+              "Work on connecting your examples back to your main argument using 'because' statements. Instead of just stating that a doctor will help you, explain *how* their advice helps you make a better decision than if you tried to figure it out alone."
+            ]
+          },
+          "next_step": {
+            "task_title": "The 'Two Voices' Decision Map",
+            "task_description": "Pick one specific problem from your essay, such as 'deciding whether to go to a party or do homework.' Write one sentence showing what a teacher would advise you to do, one sentence showing what a friend would advise, and one final sentence starting with 'It is better to ask both people because...' to explain how hearing two different ideas helps you make the right choice.",
+            "target_skill": "Supporting a central argument with relevant, multi-perspective examples."
+          },
+          "metadata": {
+            "prompt_tokens": 2526,
+            "completion_tokens": 533,
+            "total_tokens": 3059,
+            "cost_usd": 0.000466,
+            "total_latency_ms": 34099.8
+          }
+        }
+      }
+    },
+    {
+      "id": "persuade_score2_a",
+      "human_score": 2,
+      "essay_text": "When you ask for advice, you ask multiple people right? I do. One of the reasons why seeking multiple options can help you make a better choice is because when you ask more than one people for advice, they mostly give you different ideas and the more ideas you get from people the easier it feels to make that choice. Another reason why seeking multiple options can help you make a better choice is that when you ask different people for advice they would give you their own opinions about that choice. For example, if you ask your friend for advice for a choice you are going to make, that friend might tell you something positive about it, in the other hand, if you ask another friend for advice for a choice they might tell you something bad about it which will be way different than what your other friend said. The third reason why I think seeking multiple options can help you make a better choice is because if one person told you a negative advise and the other person told you a positive advise, you could pick which one you think is helpful. The fourth reason why I think seeking multiple options can help you make a better choice is because if you ask a friend for advice they can tell you their personal thoughts about that choice and if you ask another person they might give you their personal thoughts about it. For example, if you ask a friend to tell you if you should do your homework or not that friend might say \"No dont do your homework and lets hang out\" ,in the other hand, if you ask your other friend if you should do your homework or not he might say \"Yes do your homework because if you dont you might get a bad grade\", and then you would have to pick which one is better for you. To conclude, if you realy need advice, you should ask multiple people so then you could get more ideas.",
+      "word_count": 343,
+      "assessments": {
+        "gemini-3.1-pro": {
+          "model_key": "gemini-3.1-pro",
+          "model_display_name": "Gemini 3.1 Pro",
+          "model_tier": "frontier",
+          "essay_id": "persuade_score2_a",
+          "scoring": {
+            "score": 3,
+            "justification": "The essay develops a clear point of view but demonstrates limited critical thinking by relying on repetitive reasons and basic examples, such as receiving positive versus negative advice. Organization is restricted to a single paragraph with mechanical transitions, and the progression of ideas stalls as the same concept is restated multiple times. Additionally, the response exhibits weak vocabulary and an accumulation of errors in grammar and usage (e.g., 'more than one people,' 'a negative advise,' and confusing 'options' with 'opinions') that align with a developing level of mastery."
+          },
+          "feedback": {
+            "strengths": [
+              "Clear Stance and Focus: You clearly answer the prompt right from the beginning and maintain your focus throughout the essay. Your conversational opening hook ('When you ask for advice, you ask multiple people right? I do.') effectively draws the reader in and sets up your argument.",
+              "Concrete Examples: Your example about asking friends whether or not to do homework is excellent. It provides a realistic, relatable scenario that perfectly illustrates how two people can give completely opposite advice, proving your point that multiple perspectives give you choices.",
+              "Use of Transitions: You did a good job using transitional phrases like 'Another reason,' 'For example,' 'in the other hand,' and 'To conclude.' These signposts help guide the reader through your thought process from start to finish."
+            ],
+            "areas_for_improvement": [
+              "Develop Distinct Reasons: Right now, your four reasons are very similar to each other (they all focus on getting different positive or negative opinions). To make your argument stronger, try brainstorming completely different benefits. For example, you might explore how asking an expert (like a teacher) gives a different type of advice than asking a peer, or how getting multiple opinions helps you see 'blind spots' you might have missed.",
+              "Paragraph Organization: Your essay is currently written as one long block of text. Breaking your writing into distinct paragraphs—an introduction, a few body paragraphs (one for each main reason), and a conclusion—will give your essay a clearer structure and make your argument much easier for the reader to follow.",
+              "Deepen Your Reasoning: When you mention that getting different advice means 'you would have to pick which one is better for you,' tell the reader *how* having those choices actually leads to a better decision. Does it force you to think more critically? Does it help you weigh the pros and cons? Explaining the 'why' behind your claims will make your persuasion much more powerful."
+            ]
+          },
+          "next_step": {
+            "task_title": "Combining and Creating: Developing Distinct Reasons",
+            "task_description": "First, review your essay and notice how all four of your reasons share the exact same idea: 'different people give different answers.' Combine your best details from this essay into one single, strong paragraph about getting different perspectives. Then, brainstorm ONE completely new reason why asking multiple people is helpful (e.g., 'different people have different expertise' or 'if everyone agrees, you feel more confident') and write a new 4-5 sentence paragraph explaining this new idea.",
+            "target_skill": "Brainstorming and developing distinct supporting arguments (avoiding repetition)"
+          },
+          "metadata": {
+            "prompt_tokens": 2391,
+            "completion_tokens": 686,
+            "total_tokens": 3077,
+            "cost_usd": 0.006419,
+            "total_latency_ms": 70509.7
+          }
+        },
+        "gemini-3-flash": {
+          "model_key": "gemini-3-flash",
+          "model_display_name": "Gemini 3 Flash",
+          "model_tier": "lightweight",
+          "essay_id": "persuade_score2_a",
+          "scoring": {
+            "score": 3,
+            "justification": "The essay demonstrates developing mastery by establishing a clear point of view, but the reasoning is highly repetitive, essentially restating the same core idea across four separate points. While the organization is functional, it is formulaic and lacks a sophisticated progression of ideas, relying on basic transitions and a limited vocabulary. Additionally, there is an accumulation of errors in mechanics and usage, such as the confusion between 'advice' and 'advise,' the misspelling of 'realy,' and grammatical issues like 'more than one people.'"
+          },
+          "feedback": {
+            "strengths": [
+              "You have established a very clear and consistent position on the topic, making it easy for the reader to identify your central argument from the beginning to the end of the essay.",
+              "The use of a concrete, relatable example—the scenario about choosing whether to do homework—effectively illustrates how different people can offer conflicting but useful perspectives.",
+              "You use clear organizational markers and transitional phrases (such as 'Another reason,' 'The third reason,' and 'To conclude') to guide the reader through your points and signal the structure of your argument."
+            ],
+            "areas_for_improvement": [
+              "Several of your points are quite similar, such as 'different ideas,' 'different opinions,' and 'personal thoughts.' You could strengthen your argument by grouping these into one section and finding a distinct second point, such as how multiple opinions help you identify risks you might have missed.",
+              "The essay relies heavily on repeating the prompt's phrasing at the start of every paragraph. To make your writing more engaging and professional, try varying your sentence starters and using transitions that connect the specific ideas of each paragraph rather than repeating the main thesis.",
+              "You can deepen your persuasive reasoning by explaining *why* hearing a negative perspective is beneficial. For example, instead of just saying you can 'pick' the helpful one, explain how seeing the 'bad' side of a choice helps a person avoid mistakes or consider long-term consequences they hadn't thought of before."
+            ]
+          },
+          "next_step": {
+            "task_title": "The 'Three Unique Reasons' Challenge",
+            "task_description": "Identify that your current essay repeats the same idea (different people have different opinions) four times. Brainstorm three distinctly different benefits of seeking multiple opinions, such as: 1) Learning facts you didn't know, 2) Seeing a hidden danger you missed, and 3) Comparing the pros and cons. Write one 3-4 sentence paragraph for each of these three new reasons, ensuring each paragraph explains a completely different benefit.",
+            "target_skill": "Developing distinct supporting arguments to avoid logical redundancy."
+          },
+          "metadata": {
+            "prompt_tokens": 2391,
+            "completion_tokens": 571,
+            "total_tokens": 2962,
+            "cost_usd": 0.000467,
+            "total_latency_ms": 28505.0
+          }
+        }
+      }
+    },
+    {
+      "id": "persuade_score2_b",
+      "human_score": 2,
+      "essay_text": "When people ask for advice, they sometimes talk to more than one person. I think they ask more than one person for advice because other people can speak there opinion and give the person who wants advice some ideas. For example, Generic_Name wanted to plan a birthday party but she needs help on what theme she wants for her party. Generic_Name asks her mom, dad and her friends. They all said golden and blue would be a good theme for her party. Generic_Name takes there ideas. Generic_Name is now having her party golden and blue!\n\nI also think people ask more than one other person because sometimes people don't have ideas of something they need help with. Some people need a better choice, so its better to ask other people then just think of your own ideas because hearing other people's thoughts can make your ideas better. I think people should always give at least another person's thoughts on what they need help with. It is always best to get another persons idea. It can make the person who needs the advice to gain some confidence on what they need advice on.\n\nOverall, I think everyone should get another idea from someone else because it gives people more ideas. ",
+      "word_count": 205,
+      "assessments": {
+        "gemini-3.1-pro": {
+          "model_key": "gemini-3.1-pro",
+          "model_display_name": "Gemini 3.1 Pro",
+          "model_tier": "frontier",
+          "essay_id": "persuade_score2_b",
+          "scoring": {
+            "score": 3,
+            "justification": "The essay develops a point of view and demonstrates some critical thinking, but relies on a simplistic and somewhat inadequate example where all parties offer the exact same advice. Organization is basic, and the progression of ideas is limited and repetitive. Furthermore, the writing exhibits weak vocabulary, a lack of sentence variety, and an accumulation of usage errors (such as confusing 'there' with 'their' and 'then' with 'than') that do not obscure meaning but reflect developing mastery."
+          },
+          "feedback": {
+            "strengths": [
+              "You clearly state your position right from the beginning and stay focused on your main argument throughout the essay: that talking to multiple people helps generate new ideas.",
+              "You successfully included a specific, relatable example about planning a birthday party to help prove your point, which shows you are paying close attention to the prompt's instructions.",
+              "You introduced a fantastic, unique reason in your second paragraph: that getting advice helps a person 'gain some confidence.' This is a very insightful and persuasive point!"
+            ],
+            "areas_for_improvement": [
+              "To make your birthday party example even stronger, try showing how the friends and parents had *different* ideas. How did hearing those different opinions help the person make a *better* choice, rather than everyone just agreeing on blue and gold right away?",
+              "Your point about gaining confidence is excellent, but it needs more explanation. Try adding a sentence or two explaining *why* hearing from multiple people makes someone feel more confident in their final decision.",
+              "Try to vary your vocabulary to avoid repeating the words 'ideas' and 'other people' in your second paragraph and conclusion. Using synonyms like 'perspectives,' 'suggestions,' 'options,' or 'feedback' will make your argument sound even more convincing."
+            ]
+          },
+          "next_step": {
+            "task_title": "The 'Two Perspectives' Example Builder",
+            "task_description": "Rewrite your birthday party example so that Generic_Name gets *different* advice from two different people. Write a 4-5 sentence paragraph showing what Mom suggests, what her friend suggests, and how hearing both of these different ideas helps Generic_Name make a much better final choice than if she had only asked one person.",
+            "target_skill": "Developing relevant examples that clearly support the main argument"
+          },
+          "metadata": {
+            "prompt_tokens": 2031,
+            "completion_tokens": 504,
+            "total_tokens": 2535,
+            "cost_usd": 0.005059,
+            "total_latency_ms": 54863.1
+          }
+        },
+        "gemini-3-flash": {
+          "model_key": "gemini-3-flash",
+          "model_display_name": "Gemini 3 Flash",
+          "model_tier": "lightweight",
+          "essay_id": "persuade_score2_b",
+          "scoring": {
+            "score": 3,
+            "justification": "The essay demonstrates developing mastery by establishing a clear point of view, but the critical thinking is limited and the reasoning is often repetitive. While the student provides a specific example, it is simplistic and does not fully explore the complexity of why multiple perspectives are beneficial. Furthermore, the writing relies on basic vocabulary and contains several mechanical errors, such as the misuse of 'there/their' and 'then/than,' which are characteristic of the Score 3 level."
+          },
+          "feedback": {
+            "strengths": [
+              "You establish a clear and direct position early in the essay, stating that seeking multiple opinions provides a person with a wider range of ideas and perspectives.",
+              "The use of a concrete example (the birthday party theme) helps to illustrate your point in a relatable way, making the abstract concept of 'advice' more tangible for the reader.",
+              "You identify a sophisticated psychological benefit of seeking advice—gaining confidence—which goes beyond just getting information and shows you are thinking about the emotional impact of decision-making."
+            ],
+            "areas_for_improvement": [
+              "In your birthday party example, everyone gives the same advice (golden and blue). To strengthen your argument about why *multiple* opinions are helpful, consider showing what happens when people offer different or conflicting ideas, and how comparing those different options leads to a better choice.",
+              "The second paragraph contains several repetitive phrases, such as 'get another person's idea' and 'hearing other people's thoughts.' You can improve the flow of your writing by combining these sentences and using each paragraph to introduce a brand-new reason, such as how multiple opinions help us avoid mistakes or see a problem from a different angle.",
+              "To make your persuasion more powerful, try to move beyond 'I think' statements. Instead of saying 'I think people should always give at least another person's thoughts,' try a more direct approach like 'Consulting others is essential because...' This makes your argument sound more authoritative and convincing."
+            ]
+          },
+          "next_step": {
+            "task_title": "The 'Different Perspectives' Rewrite",
+            "task_description": "Rewrite the example about Generic_Name’s birthday party so that her mom, dad, and friends all give different suggestions instead of the same one. After listing the different ideas, write two sentences explaining how comparing these different choices helped Generic_Name make a better final decision than if she had only received one suggestion.",
+            "target_skill": "Developing persuasive arguments using specific, contrasting examples to demonstrate the value of multiple perspectives."
+          },
+          "metadata": {
+            "prompt_tokens": 2031,
+            "completion_tokens": 546,
+            "total_tokens": 2577,
+            "cost_usd": 0.000421,
+            "total_latency_ms": 20083.3
+          }
+        }
+      }
+    },
+    {
+      "id": "persuade_score3_a",
+      "human_score": 3,
+      "essay_text": "When someone reaches out for multiple advice. It's because of others opinion can have a positive result!\n\nsometimes opinions are brought with a positive attitude, strength, and encouragement.\n\nDifferent opinions can help someone make a better choice. Those opinions can be thoughtful enough to help a person handle situations in a positive way.\n\nPeople who have a good heart or a caring mind are more likely to give a positive opinion to someone who is having a problem or in a mixture of drama.\n\nA person who makes bad choices often reach out to multiple people for advice.\n\nSomeone's opinion can be used with a positive outcome to lead that person to make a better decision.\n\n\"An opinion given with encouragement is like a balloon filled with helium\". Advice is a personal opinion multiple people ask for to make a better choice. A lot of responsible choices are made now because of opinions that are given to a person with encouragement and a positive attitude. Asking different people for there advice on something can encourage and lift up a person to make a positive choice .\n\nWhen seeking a lot of opinions some of those opinions can determine how someone might make a responsible decision in the future. Different opinions have different understanding's. One opinion can make more since to a person than the other. Strength can often give a person enough confidence to make the right choice. An opinion with strength or even an positive attitude can change a person's way of thinking about a certain decision.\n\nOpinions given by many people can change a mindset to making a better an responsible choice when having a hard time. Different opinions can be put together to have a new way of handling situations that involve making better choices . A positive attitude in every opinion can bring joy to a person of making a better choice",
+      "word_count": 305,
+      "assessments": {
+        "gemini-3.1-pro": {
+          "model_key": "gemini-3.1-pro",
+          "model_display_name": "Gemini 3.1 Pro",
+          "model_tier": "frontier",
+          "essay_id": "persuade_score3_a",
+          "scoring": {
+            "score": 2,
+            "justification": "The essay develops a seriously limited point of view, relying on repetitive statements about 'positive attitudes' and 'encouragement' rather than providing specific details or examples to support its claims. It is poorly organized, consisting mostly of disjointed, one- or two-sentence paragraphs that fail to demonstrate a clear progression of ideas. Additionally, the response displays very little facility with language, containing frequent errors in grammar and usage (e.g., 'others opinion,' 'more since,' 'there advice') that reflect weak control of mechanics."
+          },
+          "feedback": {
+            "strengths": [
+              "You establish a clear, consistent stance right from the beginning: seeking multiple opinions helps people make positive, responsible choices. Your focus on how advice provides 'strength' and 'encouragement' shows a thoughtful understanding of human behavior.",
+              "You use creative figurative language to support your point, specifically the simile: 'An opinion given with encouragement is like a balloon filled with helium.' This is a fantastic persuasive move because it creates a strong, memorable image in the reader's mind.",
+              "You introduce a highly sophisticated piece of reasoning when you state that 'Different opinions have different understanding's' and can be 'put together.' This directly and effectively answers the prompt's core question about why getting *more than one* opinion is valuable."
+            ],
+            "areas_for_improvement": [
+              "The prompt explicitly asks for specific details and examples, but your essay relies mostly on general statements. To strengthen your argument, add a concrete, real-world scenario. For example, describe a specific situation (like choosing a college or solving a conflict with a friend) and show exactly how asking three different people led to a better decision.",
+              "You mention 'positive attitude' and 'encouragement' many times throughout the essay. To make your argument more compelling, try to replace some of this repetition with deeper explanation. For instance, expand on your excellent idea about combining opinions—explain *how* a person puts different pieces of advice together to form a new solution.",
+              "Your essay is currently broken into many short, one- or two-sentence paragraphs, which makes the argument feel a bit disconnected. Try grouping related ideas into larger, cohesive body paragraphs. You might create one paragraph about the emotional support of advice, and another dedicated entirely to how multiple perspectives give us new information."
+            ]
+          },
+          "next_step": {
+            "task_title": "Inventing a Concrete Example",
+            "task_description": "Choose a specific scenario where someone has to make a tough decision, such as buying a used car, choosing a part-time job, or picking a sport to play. Write one paragraph (5-7 sentences) telling a short story about this person asking two different people for advice, explaining exactly what different advice they received and how it helped them make a better choice.",
+            "target_skill": "Using specific details and concrete examples to support a claim"
+          },
+          "metadata": {
+            "prompt_tokens": 2361,
+            "completion_tokens": 630,
+            "total_tokens": 2991,
+            "cost_usd": 0.006101,
+            "total_latency_ms": 79439.3
+          }
+        },
+        "gemini-3-flash": {
+          "model_key": "gemini-3-flash",
+          "model_display_name": "Gemini 3 Flash",
+          "model_tier": "lightweight",
+          "essay_id": "persuade_score3_a",
+          "scoring": {
+            "score": 2,
+            "justification": "The essay develops a seriously limited point of view that relies on repetitive assertions rather than specific examples or evidence. It is poorly organized, with disjointed paragraphs that lack clear progression and fail to provide the depth required for a higher score. Additionally, the writing displays frequent errors in grammar and mechanics, such as sentence fragments and incorrect word usage, which demonstrate a lack of facility with language."
+          },
+          "feedback": {
+            "strengths": [
+              "You have identified a sophisticated core argument for seeking multiple perspectives: that 'different opinions have different understandings' and that one perspective might resonate more clearly with a person than another.",
+              "Your use of figurative language, specifically the simile comparing encouraging advice to a 'balloon filled with helium,' is an effective rhetorical move that helps the reader visualize the emotional lift that support can provide.",
+              "You make an insightful point about synthesis when you suggest that 'different opinions can be put together' to create a new solution, showing that you understand how a person can blend advice to form a better plan."
+            ],
+            "areas_for_improvement": [
+              "The essay would be much more persuasive if you included a concrete example or scenario. Try to describe a specific situation—such as a student choosing a college or a friend resolving a conflict—to demonstrate exactly how hearing different viewpoints leads to a better outcome than hearing just one.",
+              "To improve the flow of your argument, try grouping related ideas into larger paragraphs with clear topic sentences. Currently, many ideas are presented as isolated sentences; connecting them with transition words (like 'furthermore' or 'on the other hand') would help the reader follow your logic.",
+              "While you emphasize that advice should be 'positive,' you could strengthen your reasoning by exploring the 'why' behind your claims. For instance, explain how hearing a different opinion helps a person see a 'blind spot' or a risk they hadn't considered, rather than focusing primarily on the attitude of the person giving the advice."
+            ]
+          },
+          "next_step": {
+            "task_title": "The 'Two-Sided Scenario' Challenge",
+            "task_description": "Choose one specific problem (such as deciding which job to take or how to resolve a disagreement with a friend) and write a paragraph describing two different pieces of advice you might receive from two different people. Then, write one final sentence explaining how hearing both perspectives helps you make a smarter decision than hearing just one.",
+            "target_skill": "Supporting abstract claims with concrete, specific examples"
+          },
+          "metadata": {
+            "prompt_tokens": 2361,
+            "completion_tokens": 535,
+            "total_tokens": 2896,
+            "cost_usd": 0.00045,
+            "total_latency_ms": 20890.2
+          }
+        }
+      }
+    },
+    {
+      "id": "persuade_score3_b",
+      "human_score": 3,
+      "essay_text": "It is good to get advice from more than one person. Why, well first of all someone could give you bad advice or the wrong advice that is going to get you in trouble. Then someone could give you okay advice but it could always be better. You could use there advice and it could help but it could also still cause you to get in trouble or it could solve the problem but still not be great. Lastly you would have more options to make the right choice if you only have one opinion on what to do again it might not be the right choice and having more is way better. You also have more understanding of what you could do or what you could do but it would get you in more trouble.\n\nFor example i got bad advice one time and i lost some of my really good friends because i thought it would be smart to listen to him. So now i know to have more options because i made a mistake on one having one opinion on what to do.\n\nAnother example i was invited to a really cool place, but didnt know if i should go so asked for advice. i got bad advice okay advice and really good advice. I knew not to pick the bad but not sure if the okay was good enough so i picked it and never went it was crazy but it thought me to usually go with the good advice.\n\nHaving options can help you or the people around you so you dont make the mistake of having bad advice. thats why you ask for more opinons on things and you could even give good advice and tell them to also ask more people.\n\nSo, you should always have more than one option or advice to make it more helpful to you or the people around you and have better choices for things in life.",
+      "word_count": 323,
+      "assessments": {
+        "gemini-3.1-pro": {
+          "model_key": "gemini-3.1-pro",
+          "model_display_name": "Gemini 3.1 Pro",
+          "model_tier": "frontier",
+          "essay_id": "persuade_score3_b",
+          "scoring": {
+            "score": 3,
+            "justification": "The essay develops a clear point of view but relies on inadequate, vague personal examples to support its position, demonstrating only developing critical thinking. While there is a basic organizational structure, the progression of ideas is limited and sometimes repetitive. Additionally, the essay exhibits weak vocabulary ('bad advice,' 'okay advice') and contains an accumulation of grammatical and mechanical errors, such as uncapitalized 'i,' missing apostrophes, and incorrect word usage ('there' for 'their,' 'thought' for 'taught')."
+          },
+          "feedback": {
+            "strengths": [
+              "You establish a clear position right from the beginning. Your opening sentence, 'It is good to get advice from more than one person,' directly answers the prompt, and you maintain this clear focus throughout your entire essay.",
+              "You did a great job categorizing the different types of advice someone might receive ('bad,' 'okay,' and 'really good'). This was a smart persuasive move because it logically explains to the reader why relying on just one person's opinion is risky.",
+              "You successfully included personal examples to support your reasons, which the prompt specifically asked for. Sharing the story about losing friends because you only listened to one person is a powerful way to show the real-life consequences of your argument."
+            ],
+            "areas_for_improvement": [
+              "You can make your personal examples much more persuasive by adding specific details. In your first example, what was the situation, and what was the bad advice your friend gave you? Giving the reader a quick peek into the actual story will make your evidence much stronger and more engaging.",
+              "Work on clarifying the reasoning in your second example. You mention getting bad, okay, and good advice about going to a cool place, but you chose the 'okay' advice and regretted it. Explain *how* hearing all three opinions helped you learn this lesson. Did comparing them help you see which one was actually best? Make sure to connect the story back to your main claim.",
+              "Try reading your essay aloud to catch run-on sentences and places where your ideas run together. For example, 'You could use there advice and it could help but it could also still cause you to get in trouble or it could solve the problem but still not be great' could be broken into two separate, punchy sentences. This will make your argument much easier for the reader to follow."
+            ]
+          },
+          "next_step": {
+            "task_title": "Zooming In: Making Examples Concrete",
+            "task_description": "Choose one of the examples from your essay (either losing friends or being invited to a cool place) and rewrite it to be highly specific. In your new 4-6 sentence paragraph, name the exact place or situation, state exactly what the 'bad' and 'good' advice was, and describe the specific outcome instead of just saying you got 'bad advice'.",
+            "target_skill": "Elaboration and using specific, concrete details to support an argument"
+          },
+          "metadata": {
+            "prompt_tokens": 2349,
+            "completion_tokens": 641,
+            "total_tokens": 2990,
+            "cost_usd": 0.006141,
+            "total_latency_ms": 57636.6
+          }
+        },
+        "gemini-3-flash": {
+          "model_key": "gemini-3-flash",
+          "model_display_name": "Gemini 3 Flash",
+          "model_tier": "lightweight",
+          "essay_id": "persuade_score3_b",
+          "scoring": {
+            "score": 3,
+            "justification": "The essay demonstrates developing mastery by establishing a clear point of view and providing relevant personal examples, but the reasoning remains simplistic and repetitive. While the response is organized into paragraphs, the progression of ideas is limited by weak vocabulary and a lack of sentence variety. Additionally, there is an accumulation of errors in grammar and mechanics, such as the consistent failure to capitalize the pronoun 'I,' homophone confusion ('there' vs. 'their'), and frequent run-on sentences."
+          },
+          "feedback": {
+            "strengths": [
+              "You establish a clear and consistent position from the very beginning, making it easy for the reader to follow your main argument that multiple opinions lead to better outcomes.",
+              "You effectively use personal anecdotes to illustrate your points, which helps ground your abstract ideas in real-life consequences, such as the story about the social risks of following poor advice.",
+              "You demonstrate a logical progression of thought by categorizing advice into different levels of quality ('bad,' 'okay,' and 'good'), showing that you are thinking critically about the variety of information a person might receive."
+            ],
+            "areas_for_improvement": [
+              "To make your evidence more persuasive, try to include more specific details in your examples; for instance, explaining exactly what the 'bad advice' was in your first example would help the reader understand the specific danger of relying on a single source.",
+              "Work on expanding your reasoning by explaining the 'why' behind your claims—for example, when you mention that more opinions give you 'more understanding,' you could explain how different people see different parts of a problem that one person might miss.",
+              "You can strengthen the flow of your argument by using more varied transition words and combining shorter, repetitive sentences to show how your ideas connect to one another more clearly."
+            ]
+          },
+          "next_step": {
+            "task_title": "The Specificity Upgrade",
+            "task_description": "Rewrite your third paragraph (about the 'really cool place') by replacing the vague words 'bad,' 'okay,' and 'good' with specific descriptions of what the advice actually was. Describe exactly what each person suggested you do and exactly what happened when you followed the 'okay' advice.",
+            "target_skill": "Using concrete evidence and specific details to support a claim."
+          },
+          "metadata": {
+            "prompt_tokens": 2349,
+            "completion_tokens": 492,
+            "total_tokens": 2841,
+            "cost_usd": 0.000432,
+            "total_latency_ms": 27244.7
+          }
+        }
+      }
+    },
+    {
+      "id": "persuade_score4_a",
+      "human_score": 4,
+      "essay_text": "When you're trying to get advice on a choice, do you ask multiple people or do you ask on person? People usually ask many people on a decision or choice for many reasons. Having more opinions is having better knowledge about a choice. Getting advice from one person isn't going to cut it all the time. Seeking multiple opinions on a choice or decision is going to help someone get a better understanding, better point of view, and a better judgment.\n\nIts very important to have a better understanding of a choice or decision. Having a better understanding is being more confident and definite about making the better choice.\n\nMore minds you have working the better the design is, same thing goes for this too, have more minds, better the decision. You have a better chance making the better choice having multiple opinions. When your getting advice from one person your only getting their opinion, and maybe its good or bad but that's why you need different point of views.\n\nHaving a better point of view is basically seeing how other people see it and how they're different and how they're the same. If majority of people say the same thing, then it is usually the better choice. Your getting see how different people experienced it or how people have dealt with it. Getting multiple answers will get you what want and need at the same time. Getting a better point of view is especially important in making the better choice.\n\nGetting a better judgment is getting a final decision on things. You want to know what is good a choice and a bad choice. Its like getting a review on a restaurant, you want to the know the reviews, whether they're good or bad, its to get a better judgment on things and that's what you need. Having a better judgment is the most important thing into why seeking multiple opinions can help someone make a better choice because you usually make the final choice when you have a better judgment.\n\nSeeking multiple opinions on a choice is going to help someone get a better understanding, better point of view, and a better judgment. You need a better understanding to have a more confident choice and and be more definite about it. You need a better point of view to see how other people experienced it and how it effected them in a good or bad way. Finally, you need a better judgment to get a good final decision on things. Why do you think seeking multiple opinions can help someone make a better choice?",
+      "word_count": 430,
+      "assessments": {
+        "gemini-3.1-pro": {
+          "model_key": "gemini-3.1-pro",
+          "model_display_name": "Gemini 3.1 Pro",
+          "model_tier": "frontier",
+          "essay_id": "persuade_score4_a",
+          "scoring": {
+            "score": 3,
+            "justification": "The essay develops a clear point of view but demonstrates developing mastery due to inadequate evidence, limited progression of ideas, and weak vocabulary. The writer relies heavily on repetitive assertions rather than specific examples, with the only concrete example being a brief mention of restaurant reviews. Additionally, the vocabulary is notably limited (e.g., repeating the word 'better' over 20 times), and there is an accumulation of grammatical and usage errors ('ask on person,' 'Its,' 'your getting,' 'effected') that aligns the essay with a score of 3."
+          },
+          "feedback": {
+            "strengths": [
+              "You have a very clear thesis statement at the end of your introduction ('Seeking multiple opinions... is going to help someone get a better understanding, better point of view, and a better judgment'). This provides a strong, easy-to-follow roadmap for the rest of your essay.",
+              "You effectively use analogies to help the reader understand your points. Comparing the process of seeking advice to having 'more minds working [on a] design' and checking 'reviews on a restaurant' are great persuasive moves that make your reasoning relatable.",
+              "Your conclusion is well-structured. You successfully restate your thesis, summarize your three main points clearly, and end with a rhetorical question that leaves the reader thinking about your topic."
+            ],
+            "areas_for_improvement": [
+              "The prompt asks you to use specific details and examples, but your essay relies mostly on general statements. To strengthen your argument, add a real-world example of a time someone might need advice (such as buying a first car, choosing a class, or solving a conflict) and show exactly how multiple opinions would help in that specific scenario.",
+              "Your first body paragraph about 'better understanding' is a bit too brief. You mention that understanding makes a person more confident, but try to explain *how* hearing different opinions actually builds that understanding. What happens when two people give you completely different advice? Expanding on this will deepen your reasoning.",
+              "Work on building smoother transitions between your ideas. Right now, your short paragraph about understanding ('Its very important...') and the following paragraph ('More minds...') feel a bit disconnected. Try combining related thoughts or using transition phrases to show how gaining a 'better understanding' naturally leads into getting a 'better point of view.'"
+            ]
+          },
+          "next_step": {
+            "task_title": "Developing Claims with Concrete Examples",
+            "task_description": "Rewrite your second paragraph (about 'having a better understanding') by adding a specific, real-world scenario. Invent a brief story about a person making a tough decision—like buying a used car or choosing a high school class—and write 3 to 4 sentences showing exactly how asking three different people helped them understand the choice better.",
+            "target_skill": "Using specific details and concrete examples to support abstract claims"
+          },
+          "metadata": {
+            "prompt_tokens": 2769,
+            "completion_tokens": 621,
+            "total_tokens": 3390,
+            "cost_usd": 0.006566,
+            "total_latency_ms": 64920.7
+          }
+        },
+        "gemini-3-flash": {
+          "model_key": "gemini-3-flash",
+          "model_display_name": "Gemini 3 Flash",
+          "model_tier": "lightweight",
+          "essay_id": "persuade_score4_a",
+          "scoring": {
+            "score": 3,
+            "justification": "The essay demonstrates developing mastery by establishing a clear point of view and a functional organizational structure, but it relies on repetitive reasoning and weak vocabulary, such as the excessive use of the word 'better.' While the restaurant review analogy provides an adequate example, the development of ideas is thin and often circular, particularly in the first body paragraph. Additionally, there is an accumulation of errors in mechanics and usage, including the consistent misuse of homophones like 'its/it's' and 'your/you're,' which limits the overall facility of language."
+          },
+          "feedback": {
+            "strengths": [
+              "You have established a very clear organizational structure. By outlining your three main points—understanding, point of view, and judgment—in your introduction and following that same order in your body paragraphs, you make it very easy for the reader to follow your logic.",
+              "Your use of analogies is an effective persuasive technique. Comparing the process of seeking advice to 'getting a review on a restaurant' or a design team working together helps the reader visualize abstract concepts through everyday experiences.",
+              "The conclusion does a great job of synthesizing your main points. Rather than just repeating your thesis, you briefly explain the 'why' behind each point one last time, which reinforces your argument before the final closing question."
+            ],
+            "areas_for_improvement": [
+              "To make your argument more convincing, try to expand on your ideas with more specific 'what if' scenarios. For example, in your paragraph about 'understanding,' you could describe a specific choice a student might face, like picking a summer job or a school project, to show exactly how more advice leads to more confidence.",
+              "You can elevate your writing style by varying your word choice. The word 'better' appears frequently throughout the essay; consider using more precise synonyms like 'informed,' 'reliable,' 'comprehensive,' or 'effective' to give your argument more impact.",
+              "Strong persuasive writing often addresses a counter-argument. You might consider adding a section about the challenges of having too many opinions (like getting confused by conflicting advice) and then explaining how a person can navigate those contradictions to still make a good choice. This shows you have thought deeply about the complexity of the topic."
+            ]
+          },
+          "next_step": {
+            "task_title": "The 'Scenario Spotlight' Challenge",
+            "task_description": "Choose one of your three main points (Understanding, Point of View, or Judgment) and rewrite that paragraph using a specific, real-life scenario, such as choosing a summer job or buying a new phone. Instead of using general terms like 'better choice,' describe two different people giving conflicting advice and explain exactly how hearing both perspectives helps you see a detail you would have missed alone.",
+            "target_skill": "Developing abstract arguments with concrete, specific examples"
+          },
+          "metadata": {
+            "prompt_tokens": 2769,
+            "completion_tokens": 602,
+            "total_tokens": 3371,
+            "cost_usd": 0.000518,
+            "total_latency_ms": 22574.3
+          }
+        }
+      }
+    },
+    {
+      "id": "persuade_score4_b",
+      "human_score": 4,
+      "essay_text": "Have you ever been in a situation and thought to yourself, \"aw man, I wish I could get another persons advice on this right now.\" Most people think that they know what is best for them. But what they don't realize, is that most of the time they are wrong. Studies show that having multiple peoples advice is far more helpful and effective than getting your own or only one persons advice. Seeking multiple opinions can help someone make a wiser choice by learning from other peoples experiences, having a slimmer chance of making a mistake, and learning how to ask for help and advice for the future.\n\nThere are countless advantages from receiving other peoples advice. One advantage is that you will learn from other peoples experiences and have a better understanding of what you should do. For example, if you were thinking about taking all honors classes in high school, and you thought it was the right decision for you, you should still consider getting more than one opinion about your decision. Multiple viewpoints you could consider could be your parents, counselors at your school, an older sibling, or a trusted adult. These other viewpoints could say that all honors is too hard, or that you would be too stressed. But by having multiple opinions, you will be able to make the right decision for you.\n\nIn addition, by seeking multiple opinions you will have a slimmer chance of making a mistake. If you seek more than one person for advice, then you will learn what to do, and what to avoid. For example, if you asked your parents to buy you a vape pen because everyone at school was doing it, your parents and anyone else you asked would most likely respond by saying no. They would inform you on how risky and bad vape pens are, and advise you to never participate in that behavior. By them advising you how bad vaping is, then you would take into account their advice and not vape, thus dodging a bullet of cancer and an abundant amount of other health issues. When having advice on why vaping is bad, it will cause you to make a better choice, limiting chances of making a mistake that can hinder your future.\n\nLastly, when getting multiple viewpoints on a decision or issue, it will allow you to be more comfortable with asking for help and advice, which can lead to a successful future. Asking questions and talking to people is always a good thing, especially when it comes to advice and opinions. If you don't feel comfortable with asking for advice or opinions, then you may not be able to make good choices, which could result in bad decision making later in life. For example, if your friend asked you to smuggle some drugs into school with him and you didn't get any advice or talk to anyone, then you wouldn't hesitate to help him. This could result in a lifetime of drug problems, which could resolve in going to jail.\n\nIn conclusion, asking for more than one persons opinion is successful for making better decisions by allowing you to get other peoples advice and point of views on your decision, having less of a chance to make mistakes, and making you more comfortable with asking questions. Getting other peoples advice and opinions is far more effective than relying on one persons, because you can see multiple point of views, which will allow you to make the best decision for you. When receiving multiple opinions, it results in a smaller chance of making mistakes, which can prevent future problems and issues in life. And lastly, by learning to ask for advice and help, it allows you to be more comfortable with other peoples views and opinions, which can help you be successful later in life. So next time you are ever in a situation that requires advice, you may want to consider having more than one persons opinion. ",
+      "word_count": 662,
+      "assessments": {
+        "gemini-3.1-pro": {
+          "model_key": "gemini-3.1-pro",
+          "model_display_name": "Gemini 3.1 Pro",
+          "model_tier": "frontier",
+          "essay_id": "persuade_score4_b",
+          "scoring": {
+            "score": 4,
+            "justification": "The essay develops a clear point of view and demonstrates competent critical thinking, following a standard five-paragraph structure. While the organization is logical and coherent, the examples provided in the second and third body paragraphs focus more on seeking any advice rather than the prompt's specific focus on seeking multiple opinions. The language is generally appropriate, but there are consistent mechanical errors, such as missing possessive apostrophes ('peoples,' 'persons') and minor word choice issues ('resolve in going to jail'), which align with an adequate mastery score of 4."
+          },
+          "feedback": {
+            "strengths": [
+              "You established a strong, clear organizational structure. Your introduction features a clear thesis statement that outlines your three main points, and your body paragraphs follow this roadmap perfectly, ending with a solid concluding paragraph that summarizes your argument.",
+              "You did a great job including specific, relatable examples, particularly in the first body paragraph about taking all honors classes. Listing the different people a student could ask (parents, counselors, siblings) clearly illustrates the concept of gathering multiple viewpoints.",
+              "Your essay has a strong persuasive voice, framed nicely by your introduction and conclusion. Starting with a relatable hook ('Have you ever been in a situation...') and ending with a direct call to action effectively engages your reader from start to finish."
+            ],
+            "areas_for_improvement": [
+              "Make sure all your examples specifically address the prompt's focus on *multiple* opinions. In your paragraphs about vaping and smuggling drugs, the examples focus more on the benefit of getting *any* adult advice rather than gathering *several different* perspectives. Try adjusting these to show how hearing from two or three different people provides a more complete picture than just asking one.",
+              "Consider choosing more realistic, everyday dilemmas for your examples to make your argument more convincing. Asking a parent to buy a vape pen or being asked to smuggle drugs are extreme situations; using relatable scenarios like choosing a part-time job, buying a first car, or handling a disagreement with a friend would make your reasoning much stronger.",
+              "Deepen your persuasive reasoning by explaining *how* a person uses the multiple opinions they gather. In your honors class example, you could elaborate on how weighing a counselor's academic advice against a parent's knowledge of your stress levels helps you find a balanced compromise. Showing this 'weighing' process will make your argument much more sophisticated."
+            ]
+          },
+          "next_step": {
+            "task_title": "Revising Examples to Match the Prompt",
+            "task_description": "Rewrite your second body paragraph (the vape pen example) so that it demonstrates the value of seeking *multiple* opinions, rather than just getting advice from one source. Write a new 5-8 sentence paragraph where a person faces a difficult choice, asks two different people for advice, receives different but helpful perspectives from each, and combines those viewpoints to make a wiser decision.",
+            "target_skill": "Developing relevant examples that directly address the specific nuance of the prompt"
+          },
+          "metadata": {
+            "prompt_tokens": 3540,
+            "completion_tokens": 646,
+            "total_tokens": 4186,
+            "cost_usd": 0.007655,
+            "total_latency_ms": 59416.3
+          }
+        },
+        "gemini-3-flash": {
+          "model_key": "gemini-3-flash",
+          "model_display_name": "Gemini 3 Flash",
+          "model_tier": "lightweight",
+          "essay_id": "persuade_score4_b",
+          "scoring": {
+            "score": 4,
+            "justification": "The essay demonstrates adequate mastery by developing a clear point of view supported by relevant, though occasionally simplistic, examples such as choosing honors classes and avoiding risky behaviors. It is well-organized, following the structure laid out in the introduction, and demonstrates a logical progression of ideas with clear transitions. While the language is functional and the meaning is clear, the vocabulary is somewhat repetitive and the essay lacks the sophisticated sentence variety and depth of critical thinking required for a higher score."
+          },
+          "feedback": {
+            "strengths": [
+              "Clear organizational structure: You provide a strong thesis statement at the end of your introduction that acts as a roadmap for the rest of the essay, making your argument easy to follow.",
+              "Use of relatable, specific examples: By using scenarios like choosing honors classes or dealing with peer pressure, you ground your abstract argument in real-world situations that your audience can easily visualize.",
+              "Effective use of transitions: You use transitional phrases such as 'In addition' and 'Lastly' to signal the progression of your ideas, which helps maintain the flow of your writing."
+            ],
+            "areas_for_improvement": [
+              "Strengthening logical reasoning: In the fourth paragraph, the jump from not asking for advice to smuggling drugs is a very extreme example. Try to use more 'middle-ground' scenarios to show how seeking advice helps with everyday decisions, which will make your argument feel more realistic and persuasive.",
+              "Developing evidence beyond generalizations: You mention that 'Studies show' multiple opinions are better, but you don't describe a specific study or explain the data. To build more authority, try to elaborate on what those studies found or provide more detailed logical reasoning to support your claims.",
+              "Addressing counter-arguments: A powerful persuasive move is to acknowledge the 'other side'—for example, the idea that too many opinions might be confusing. By addressing a potential downside and then explaining why seeking multiple opinions is still better, you make your own stance much stronger."
+            ]
+          },
+          "next_step": {
+            "task_title": "Navigating Conflicting Perspectives",
+            "task_description": "Read a scenario where two trusted sources give opposite advice: a coach tells you to join a competitive sports team to build discipline, but a teacher suggests joining the debate club to improve public speaking. Write one paragraph explaining how hearing these two different viewpoints helps you make a better decision than hearing only one, focusing specifically on how you would weigh the pros and cons of each to find a 'middle ground' or a personalized fit.",
+            "target_skill": "Synthesizing diverse or conflicting viewpoints to create a more nuanced persuasive argument."
+          },
+          "metadata": {
+            "prompt_tokens": 3540,
+            "completion_tokens": 561,
+            "total_tokens": 4101,
+            "cost_usd": 0.000578,
+            "total_latency_ms": 21915.2
+          }
+        }
+      }
+    },
+    {
+      "id": "persuade_score5_a",
+      "human_score": 5,
+      "essay_text": "You are in a relationship with a boy named Generic_Name and everything is going well. You are also best friends with a girl named Generic_Name, who starts to become jelous becuase of how much time you are spending with Generic_Name, so she tells you to make choice him or me. now you have two choices to make eithier to stay with Generic_Name or go with Generic_Name you do not know what to do so you ask for advice from friends, family and neighbors and they tell you something diffrent but you are happy because now you have diffrent opptions to choose from than the ones you had in mind.\n\nWhen people need advice they should talk to more than one person because they might get a better alterniative choice than what they had before, or they could see what their neighbors,friends and family would do in your situation, or they might give you great tips that you could you in the future.\n\nThe first reason people should get advice from more than one person is because you might get a better option than what they had mind, like for instance lets go back to the story ,and lets say the child was gonna tell her friend off by telling her that she was a loser and that she never liked her anyways or that she should cry herself a river and build herself a bridge and get over the fact that she spending most of her time with Generic_Name. But instead you sat her friend down and tell her that she did not mean to spend all her time with Generic_Name or you might even go out to lunch togather and talk about whatever was bothering you. Which would be a way better outcome than the first exsample.\n\nThe second reason people should get advice from more than one person is because it is better to hear what your neighbors, friends, and family would do in your situation because you might not agree with the first advice you get. For exsample lets say the child in the story asks her neighbor what she should do and they tell her to punch the girl now you may or may not agree with that but you always have your friends and family but maybe your friends tell you to leave Generic_Name your other friend and stay with Generic_Name but you do not like that choice either, so you go to your family and they tell you to do what you think is right so you think about it and you sit your friend down to talk.\n\nthe third and last reason you should get advice from more than one person is because someone might give you tips that you could use in the future. Like maybe your aunt has been through what you are going through and wants to give incouraging words like let your heart deside not your friends or you will know who is best for you. Or maybe your grandma tells you that if your friend can't be happy for you then she is not a good friend which you could use when you are older like if someone cant love you then they are not the one for you and that you will find the right person oneday maybe not right now.\n\nInconclusion getting more than one persons advice is best because we do not know everything and depending on only one persons advice can be quite unsettling at times so leaning on other people opioions can help a lot now we might not like what one person says but thats why we always have other peoples advice to usecso we should use all the advice that comes our way.",
+      "word_count": 617,
+      "assessments": {
+        "gemini-3.1-pro": {
+          "model_key": "gemini-3.1-pro",
+          "model_display_name": "Gemini 3.1 Pro",
+          "model_tier": "frontier",
+          "essay_id": "persuade_score5_a",
+          "scoring": {
+            "score": 3,
+            "justification": "The essay develops a clear point of view and follows a basic organizational structure, demonstrating some critical thinking. However, it relies on a single, simplistic hypothetical scenario stretched across the response, which serves as somewhat inadequate evidence. Furthermore, the essay demonstrates significant problems in sentence structure, consisting largely of run-on sentences, and contains an accumulation of spelling and grammatical errors (e.g., 'jelous,' 'diffrent,' 'exsample') that keep it at a developing level of mastery."
+          },
+          "feedback": {
+            "strengths": [
+              "You wrote a very clear thesis statement in your second paragraph that outlines three distinct reasons for seeking multiple opinions. This creates a strong, easy-to-follow roadmap for your entire essay.",
+              "Your use of an extended hypothetical scenario (the dilemma between the friend and the boyfriend) is a creative way to hook the reader. Carrying this single story through the essay makes your argument relatable and cohesive.",
+              "In your second body paragraph, you do a fantastic job showing exactly *why* multiple opinions matter. By walking the reader through a progression of bad advice (the neighbor) to unhelpful advice (the friends) to good advice (the family), you perfectly prove your point that the first piece of advice isn't always the best."
+            ],
+            "areas_for_improvement": [
+              "In your first body paragraph, you describe a great outcome (taking the friend to lunch instead of yelling at her), but you don't explicitly mention *who* gave you that advice. To strengthen your argument, make sure to clearly connect that positive outcome back to the act of asking someone for their opinion.",
+              "While your story about the friend and boyfriend is engaging, relying entirely on one scenario makes your argument a bit narrow. Try introducing a different type of example in one of your paragraphs—such as making a choice about school, a job, or a big purchase—to show that your reasons apply to many different areas of life.",
+              "Several of your best persuasive points are hidden inside very long sentences, particularly in your introduction and conclusion. Try reading your essay aloud to find places where you can break long sentences into two or three shorter ones. This will make your reasoning much punchier and easier for the reader to digest."
+            ]
+          },
+          "next_step": {
+            "task_title": "Broadening Evidence: Using Real-World Examples",
+            "task_description": "Rewrite your second body paragraph using a completely new, real-world example instead of the relationship story. Choose a practical situation where someone needs advice—such as buying a first car, choosing a career path, or deciding how to treat a sports injury—and write 4-6 sentences explaining how getting multiple opinions helps in that specific scenario.",
+            "target_skill": "Developing diverse, real-world examples to strengthen a persuasive argument"
+          },
+          "metadata": {
+            "prompt_tokens": 3363,
+            "completion_tokens": 611,
+            "total_tokens": 3974,
+            "cost_usd": 0.007259,
+            "total_latency_ms": 67355.2
+          }
+        },
+        "gemini-3-flash": {
+          "model_key": "gemini-3-flash",
+          "model_display_name": "Gemini 3 Flash",
+          "model_tier": "lightweight",
+          "essay_id": "persuade_score5_a",
+          "scoring": {
+            "score": 3,
+            "justification": "The essay demonstrates developing mastery by establishing a clear point of view and following a structured organizational plan with a distinct introduction, body, and conclusion. However, it relies on a single, repetitive hypothetical scenario and exhibits an accumulation of errors in mechanics, including frequent spelling mistakes and run-on sentences. The vocabulary remains basic, and the lack of sentence variety and formal control prevents it from reaching a higher score."
+          },
+          "feedback": {
+            "strengths": [
+              "You effectively use a consistent hypothetical scenario (the conflict between the two 'Generic_Names') throughout the essay to ground your abstract arguments in a relatable, concrete situation.",
+              "The essay follows a clear and logical organizational structure, using a thesis statement in the introduction and distinct transition words like 'The first reason' and 'Inconclusion' to guide the reader.",
+              "You identify three distinct and valid persuasive points: finding better alternatives, seeing different perspectives when you disagree with the first one, and gaining long-term wisdom for the future."
+            ],
+            "areas_for_improvement": [
+              "Work on breaking down long run-on sentences into shorter, more impactful statements; for example, the first paragraph is one continuous sentence, which can make your argument harder for the reader to follow.",
+              "Strengthen your reasoning by explaining the 'why' behind your examples—in the first body paragraph, you could explain why a calm conversation leads to a better outcome than an angry confrontation to make your point more persuasive.",
+              "Consider addressing the challenge of receiving conflicting advice; explaining how someone can decide which person's opinion to trust when they all say something different would add depth to your argument."
+            ]
+          },
+          "next_step": {
+            "task_title": "The 'Stop Sign' Edit",
+            "task_description": "Take your first body paragraph and identify every place where you used 'and', 'or', or 'so' to join long ideas together. Rewrite that paragraph by removing at least four of those connectors and replacing them with a period and a capital letter to create clear, separate sentences.",
+            "target_skill": "Sentence boundary control and eliminating run-on sentences"
+          },
+          "metadata": {
+            "prompt_tokens": 3363,
+            "completion_tokens": 462,
+            "total_tokens": 3825,
+            "cost_usd": 0.000521,
+            "total_latency_ms": 18944.4
+          }
+        }
+      }
+    },
+    {
+      "id": "persuade_score5_b",
+      "human_score": 5,
+      "essay_text": "Children were told sometime in their life that everybody was unique and different in some sort of way, that there were absolutely no two people that looks the same, much less think and act the same. This applies in everyday life from then and getting advice is not the exception. Everybody has different beliefs, experience and ways to do things so it's hard to find one person that exactly understand you to the point of giving you advice perfectly. It's much better to talk to several different people and think about the different possibilities the advice might have to find the perfect solution for the problem. People should ask the advice of multiple people because of different beliefs or prejudice, different experience and different ways that we all think.\n\nIt's no opinion that everybody has different beliefs. People fight over their beliefs everyday on the news everyday and people usually become friends with others who has the same beliefs as them. Although beliefs may be factual or wrong, it's what people hold close to and no matter how hard you might try, prejudice is unavoidable with beliefs. As a person giving advice, this will change your advice a little if not a lot and as a person receiving advice this might challenge your own beliefs. Asking multiple people for advice might help you understand which is the beliefs that differentiate and translate into your actions.\n\nEverybody was born differently, in different situations and in different times. This impacts their experiences, from every moment of their life. Even if two people go to the same event, they might still have absolutely separate experiences, because everybody might feel different things at different times. For example, if somebody wants advice on a person, two people might totally different and separate experiences with that one person because we don't behave and react to things the exact same everyday. Asking multiple people will avoid and help you combine the helpful experience and estimate what would happen, where if you ask only one person, their experience might be completely different from you.\n\nJust like beliefs and experiences, they way people thinks is always going to be different. An example is the thinking difference between children and adults. How children thinks aren't that mature yet but they can probably think quicker but less effective. Adults could think much slower but overall make the wiser decisions. This can impact advice giving and getting all kinds of point of views can help you sort out your thoughts and make the overall best decision for yourself on your own problem more than getting one piece of advice and doing the wrong thing for yourself.\n\nGetting advice is easier to manage and organize if it's from all kinds of different people. One person giving you advice may impact your problem to be even worse because they might have different beliefs, experience and the way they think may be different. The person who has the problem should be the one deciding, and getting advice from one person might pressure them to do what would make their problem worse or not the way the original person might have wanted it to go like.",
+      "word_count": 523,
+      "assessments": {
+        "gemini-3.1-pro": {
+          "model_key": "gemini-3.1-pro",
+          "model_display_name": "Gemini 3.1 Pro",
+          "model_tier": "frontier",
+          "essay_id": "persuade_score5_b",
+          "scoring": {
+            "score": 4,
+            "justification": "The essay develops a clear point of view and demonstrates competent critical thinking by categorizing the benefits of multiple opinions into differing beliefs, experiences, and thinking styles. It is generally well-organized with a clear introduction, body paragraphs, and conclusion, showing adequate progression of ideas. However, it demonstrates inconsistent facility with language and contains several noticeable grammatical errors (e.g., 'no two people that looks the same,' 'they way people thinks'), which aligns it with an adequate level of mastery."
+          },
+          "feedback": {
+            "strengths": [
+              "You wrote a very clear and effective thesis statement in your introduction. By stating that people should seek multiple opinions because of 'different beliefs or prejudice, different experience and different ways that we all think,' you provided a perfect roadmap for your three body paragraphs.",
+              "You did a great job using a hypothetical scenario to explain your reasoning in the third paragraph. Explaining how two people might have completely different experiences with the same person helps the reader clearly understand why getting multiple perspectives is so valuable.",
+              "You maintained a strong focus on the prompt's goal throughout your essay. By consistently explaining how different viewpoints help the advice-seeker 'sort out your thoughts and make the overall best decision for yourself,' you kept your persuasive argument centered on the benefits to the decision-maker."
+            ],
+            "areas_for_improvement": [
+              "While your reasoning about 'beliefs' in the second paragraph is smart, it is a bit abstract. You can strengthen this paragraph by adding a specific, real-world example. For instance, what is a specific problem where two friends might give completely different advice based on their personal values?",
+              "In your fourth paragraph, your comparison between how adults and children think is an interesting point, but it could be connected more directly to a specific choice. Try adding a sentence explaining a specific scenario (like choosing a class or handling a conflict) where getting advice from both a peer and an adult would lead to a better outcome.",
+              "Take a look at your conclusion. You introduce a brand new idea here about feeling 'pressured' to follow one person's advice. In persuasive writing, it is usually best to use the conclusion to summarize your main points and leave the reader with a powerful final thought, rather than introducing new arguments at the very end."
+            ]
+          },
+          "next_step": {
+            "task_title": "Creating Concrete Examples",
+            "task_description": "Select one of your body paragraphs and rewrite it to include a specific, real-world scenario instead of a general statement. For instance, instead of using the vague example 'if somebody wants advice on a person,' invent a brief, detailed story about a student asking two different friends for advice on whether to join a specific club, showing exactly how their different past experiences lead to different, helpful advice.",
+            "target_skill": "Developing specific, concrete examples to support abstract persuasive claims"
+          },
+          "metadata": {
+            "prompt_tokens": 3069,
+            "completion_tokens": 622,
+            "total_tokens": 3691,
+            "cost_usd": 0.006946,
+            "total_latency_ms": 58465.6
+          }
+        },
+        "gemini-3-flash": {
+          "model_key": "gemini-3-flash",
+          "model_display_name": "Gemini 3 Flash",
+          "model_tier": "lightweight",
+          "essay_id": "persuade_score5_b",
+          "scoring": {
+            "score": 4,
+            "justification": "The essay demonstrates adequate mastery by establishing a clear point of view and supporting it with relevant, logical reasons such as differences in beliefs, experiences, and maturity. While the organization is consistent and the progression of ideas is easy to follow, the writing is hampered by repetitive vocabulary and frequent subject-verb agreement errors (e.g., 'people who has,' 'way people thinks'). The examples provided are appropriate and demonstrate competent critical thinking, but they lack the depth and sophistication required for a higher score."
+          },
+          "feedback": {
+            "strengths": [
+              "You established a very clear 'roadmap' thesis statement at the end of your introduction, which outlines the three main points (beliefs, experience, and ways of thinking) that you follow consistently throughout the essay.",
+              "You demonstrate a sophisticated understanding of subjectivity by explaining that advice is rarely neutral; your point that 'prejudice is unavoidable' because of an advisor's personal beliefs adds great depth to your argument.",
+              "The comparison between child and adult thinking styles in your fourth paragraph is an effective use of a concrete example to illustrate how different demographics offer unique perspectives."
+            ],
+            "areas_for_improvement": [
+              "While you mention 'advice on a person' as an example in your third paragraph, you could make this much more persuasive by creating a specific hypothetical scenario (e.g., asking a coach versus a teammate for advice on a sports injury) to show exactly how their experiences would lead to different suggestions.",
+              "You can strengthen your reasoning by explaining the 'so what?' factor more clearly. For instance, in the second paragraph, you could explain how a person actually uses those 'differentiating beliefs' to make their final decision, rather than just identifying that they exist.",
+              "To make your argument even more robust, try acknowledging a potential downside to seeking multiple opinions—such as feeling overwhelmed or confused by too much conflicting information—and then explain how a person can overcome that challenge to still make a better choice."
+            ]
+          },
+          "next_step": {
+            "task_title": "The Logical Bridge Rewrite",
+            "task_description": "Select your paragraph about 'different experiences' and rewrite it into four clear, precise sentences: 1) Identify a specific scenario where two people have different experiences with the same thing, 2) Explain why relying on just one of those people's advice would be risky, 3) Describe how a second opinion provides a necessary contrast, and 4) State the specific advantage gained by comparing the two. Avoid repeating the phrase 'everybody is different' and focus on the 'how' and 'why' of the decision-making process.",
+            "target_skill": "Causal reasoning and logical development"
+          },
+          "metadata": {
+            "prompt_tokens": 3069,
+            "completion_tokens": 578,
+            "total_tokens": 3647,
+            "cost_usd": 0.000538,
+            "total_latency_ms": 25085.1
+          }
+        }
+      }
+    },
+    {
+      "id": "persuade_score6_a",
+      "human_score": 6,
+      "essay_text": "Asking multiple people for advice can be a very beneficial thing as it can increase your knowledge of a specific topic, let you know mindsets of others, and be able to combine all advice into one superior answer. Many people feel that the only person that can give them the right advice would be themselves but this isn't true. The reason people might feel that way is because they might consider themselves wiser than the people around them.\n\nTo start, increasing your knowledge on something you might not be familiar with and or new to by asking others is something others do but fail to find the right people or don't want to do for their own reasons. An example of asking others to further a persons information is a person where he doesn't know what temperature his lasagna needs to be cooked at in order to have the great meal he wants to get. He asks multiple people and by doing that realizes that people all have a different answer, with some using the microwave to others nearly burning their lasagna whenever they cook. From all the advice he begins to put together his mind on what temperature, and at the end of the his night has a good dinner with his family. The example is that not only did he primarily demonstrate the first reason, but lightly used the second and third reasons.\n\nFurthermore, knowing the mindsets of others can help as you can see whos advice is good and whos advice isn't so good. To demonstrate a man needs to fix his pipe as it is leaking, but the plumbers are already busy helping some other people. The man asks his friends for what he should do, receiving different answers from each person. His first friend tells him to stop the leaking in the meanwhile with twine, his second friend tells him to use a cloth and put tape over the cloth to keep it there, and his last friend tells him to use lasagna while he and is family laugh in the background. From then the man can conclude that his first friend isn't that bright, his second friend is a pretty smart guy, and that his third friend is quite jester. While he clearly knew who had the best answer he, if he had more friends could've used the third reason to great advantage.\n\nLastly, putting together all answers and choosing the best over the worst answers is something a person will have to do when getting all kinds of advice. To further explain, that means to have multiple good answers and mush them into a really good piece of advice. To showcase this, A woman wants to dye her hair red but doesn't know which shade or variant of red. She asks her friends and they all give different answers on which shade the woman should go with. Her first friend says dark red, Second says hot red, and third says light red. The woman decides that the best way to dye her hair would be to have dark red at the roots, hot red in the middle, and light red at her tips. By doing this she impresses her friends and family very much and she also has used the final reason to her greatest advantage. So it should be fair to say that asking multiple people for advice is a good thing to do.\n\nTo conclude, asking more than one person on what to do in a certain situation is the best thing to do as it increases wisdom of a certain problem, can show how others think and from that determine who is best to ask advice from, and be able to mold and fold all answers into a very good piece of advice. Of course in order for all of these to go right, you need to ask multiple people. ",
+      "word_count": 646,
+      "assessments": {
+        "gemini-3.1-pro": {
+          "model_key": "gemini-3.1-pro",
+          "model_display_name": "Gemini 3.1 Pro",
+          "model_tier": "frontier",
+          "essay_id": "persuade_score6_a",
+          "scoring": {
+            "score": 3,
+            "justification": "The essay develops a clear point of view and follows a basic organizational structure, but it relies on simplistic and sometimes inadequate examples, such as a friend jokingly suggesting 'lasagna' to fix a leaking pipe. Additionally, the writing demonstrates problems in sentence structure with frequent awkward phrasing, weak vocabulary choices like 'mush them,' and an accumulation of grammatical errors ('whos,' 'a persons') that hinder the smooth progression of ideas."
+          },
+          "feedback": {
+            "strengths": [
+              "You established a very clear and effective organizational structure. Your introduction provides a strong thesis statement with three distinct reasons (increasing knowledge, understanding mindsets, and combining advice), and you follow this roadmap perfectly in your body paragraphs.",
+              "Your third body paragraph features a fantastic example of synthesizing advice. The story about combining three different shades of red hair dye perfectly illustrates your argument about taking multiple opinions and 'molding' them into one superior choice.",
+              "You did a great job acknowledging a counter-perspective in your introduction. By mentioning that some people don't ask for advice because they consider themselves 'wiser than the people around them,' you show strong audience awareness and set up your persuasive argument effectively."
+            ],
+            "areas_for_improvement": [
+              "While your examples are creative, try to use more realistic or real-world situations to make your argument more convincing. For instance, asking multiple people for a lasagna cooking temperature instead of reading a recipe feels a bit artificial. Think about complex real-life choices where people truly need outside guidance, like choosing a career path, solving a conflict, or making a major purchase.",
+              "In your second body paragraph about the leaking pipe, make sure to connect your reasoning fully back to the prompt. You focus on how the man learns which friends are smart or funny, but you should explicitly explain how filtering out this bad advice ultimately helps him make a better final decision about the pipe.",
+              "Work on elevating your vocabulary and smoothing out informal phrasing to make your persuasive voice more authoritative. For example, instead of saying you can 'mush them into a really good piece of advice,' you might write that you can 'synthesize' or 'combine these perspectives to form an ideal solution.'"
+            ]
+          },
+          "next_step": {
+            "task_title": "Upgrading Evidence: From Hypotheticals to Real-World Examples",
+            "task_description": "Select either the leaking pipe or the lasagna paragraph from your essay and rewrite it using a realistic, everyday scenario. Brainstorm a genuine situation where someone actually needs advice—such as buying a first car, choosing high school classes, or resolving a conflict—and write a new 5-7 sentence paragraph demonstrating how seeking multiple opinions leads to a better decision.",
+            "target_skill": "Developing credible, realistic examples to strengthen persuasive arguments"
+          },
+          "metadata": {
+            "prompt_tokens": 3450,
+            "completion_tokens": 604,
+            "total_tokens": 4054,
+            "cost_usd": 0.007333,
+            "total_latency_ms": 64494.4
+          }
+        },
+        "gemini-3-flash": {
+          "model_key": "gemini-3-flash",
+          "model_display_name": "Gemini 3 Flash",
+          "model_tier": "lightweight",
+          "essay_id": "persuade_score6_a",
+          "scoring": {
+            "score": 4,
+            "justification": "The essay demonstrates adequate mastery by developing a clear point of view supported by three distinct and relevant examples. While the organization is consistent and the progression of ideas is logical, the language use is occasionally inconsistent, featuring repetitive phrasing and some informal vocabulary (e.g., 'mush them'). There are also several mechanical and grammatical errors, such as 'whos' for 'who's' and 'quite jester,' but they do not significantly obscure the meaning."
+          },
+          "feedback": {
+            "strengths": [
+              "You established a clear and effective roadmap in your introduction, outlining three distinct benefits (increasing knowledge, understanding mindsets, and combining advice) that provide a logical structure for the reader to follow.",
+              "Your use of concrete, relatable examples—such as the lasagna temperature and the hair dye scenario—helps to ground your abstract arguments in real-world situations, making your points more accessible and persuasive.",
+              "You effectively addressed a counter-argument in your introduction by acknowledging why some people might resist outside advice (the belief that they are wiser than others), which adds a layer of sophistication to your persuasive stance."
+            ],
+            "areas_for_improvement": [
+              "To improve the clarity and impact of your writing, try breaking up long, complex sentences into shorter, more focused ones. For example, the sentence in the second paragraph describing the lasagna cooking process contains several distinct ideas that would be more powerful if separated by periods.",
+              "Strengthen the 'connective tissue' between your examples and your thesis by explaining the 'how' more deeply. In the plumbing example, you could explain more explicitly how identifying the reliability of the source (the 'jester' vs. the 'smart guy') directly leads to a more successful repair outcome.",
+              "Consider refining your word choice to maintain a more formal and authoritative tone. Replacing informal phrases like 'mush them into a really good piece of advice' with more precise academic verbs like 'synthesize,' 'integrate,' or 'incorporate' would elevate the overall quality of your argument."
+            ]
+          },
+          "next_step": {
+            "task_title": "The Three-Sentence Argument Rewrite",
+            "task_description": "Select one body paragraph from your essay and rewrite its core argument into exactly three sentences: a Topic Sentence stating the reason, a Logic Sentence explaining *how* it works, and a Concluding Sentence showing the result. You must replace the narrative story (e.g., the lasagna or the plumber) with a general explanation of the principle.",
+            "target_skill": "Logical reasoning and sentence concision"
+          },
+          "metadata": {
+            "prompt_tokens": 3450,
+            "completion_tokens": 552,
+            "total_tokens": 4002,
+            "cost_usd": 0.000566,
+            "total_latency_ms": 23971.8
+          }
+        }
+      }
+    },
+    {
+      "id": "persuade_score6_b",
+      "human_score": 6,
+      "essay_text": "Have you ever been stuck, not knowing what choice is best? Well, seeking multiple opinions can help you make better decisions in many ways. Gaining input from your peers, parents, or teachers can help give you new ideas, stop you from doing something you'll regret, and even make you more confident in your own decisions.\n\nSeeking for the advice and opinions of others can help you make a better choice by opening your mind to new ideas. Being open to the input of the people around you could change the way you think about a certain choice you have to make, and allow you to better weigh your options. Seeking the advice of others has definitely helped me make better decisions. One night, I was so set on going to my friend's house, but I had to watch my little sister. I kept on trying to convince my parents that she could be home alone, when really I just didn't want to have to babysit. Finally, I asked my mom if there was any way I could get around this, and she suggested having my friends over while I babysat. My dad suggested taking her with me to my friend's house. I was so focused on my idea that wasn't getting me anywhere, but when I asked for advice, new ideas were presented to me. It opened my mind to multiple options I'd never thought of before, all better than mine. This helped me make a better choice. You may be stubbornly focused, driving towards one destination in the distance, unable to see any other option. Listening the advice of the people around you can change that, giving you a whole new choice of what you could do, where you could go.\n\nSeeking the advice of others can also help you make better decisions by stopping you from doing something you might regret. Say you're about to make a huge, life-changing decision, or even a small one. It's smart to first ask your peers, parents, or teachers if this is what's best. They may be able to stop you from doing something you will regret in the future. Your parents and teachers have experience, and hearing their input can help you make a better choice. Think about the decisions you have made in you life that you wish you had made differently. Think about how seeking the multiple opinions- from your friends, parents, people you look up to- could have helped you make a better choice. Seeking multiple opinions can show you that the decision you are making isn't the best one for you, and could help you make a choice that you won't regret later in life.\n\nFinally, you may feel more confident in your own decisions after seeking multiple opinions. Maybe you are about to make a decision, but you are't very confident. Seeking the opinions of multiple people can help reinforce your decisions, like an extra set of armor. Last spring, my brother got into two of his top choices for grad school. Both the University of Chicago and Princeton had very good economics programs, which he had a PhD in. It was a very hard decision, so he did his research from multiple sources, including visiting both schools with family. After listening to my parents, his economics professor at his under-grad school, and seeing the schools for himself, he made the decision to go to the University of Chicago. He is finishing up his first year there now, and has loved it. Seeking multiple opinions and sources in this big decision of his life helped him make the choice that was good for him, and made him more confident in his own choice to go there.\n\nSeeking the opinions of multiple people can help you make better choices by opening your mind up to new ideas, stopping you from doing something you might regret, and make you more confident in your own decisions.               ",
+      "word_count": 662,
+      "assessments": {
+        "gemini-3.1-pro": {
+          "model_key": "gemini-3.1-pro",
+          "model_display_name": "Gemini 3.1 Pro",
+          "model_tier": "frontier",
+          "essay_id": "persuade_score6_b",
+          "scoring": {
+            "score": 5,
+            "justification": "The essay effectively develops a clear point of view and demonstrates strong critical thinking by offering three distinct reasons why seeking multiple opinions is beneficial. It is well-organized with a logical progression of ideas and generally uses appropriate, detailed examples, such as the personal anecdote about babysitting and the brother's graduate school decision, though the second body paragraph relies more on generalities. The writer exhibits facility with language, using apt vocabulary and varied sentence structures, and remains generally free of errors despite a few minor typos."
+          },
+          "feedback": {
+            "strengths": [
+              "Your essay features a highly effective and clear organizational structure. Your introduction provides a strong thesis statement with three distinct reasons (getting new ideas, preventing regret, and building confidence), and each body paragraph perfectly aligns with one of these points.",
+              "You do a fantastic job using specific personal anecdotes to support your arguments. The story about trying to get out of babysitting clearly demonstrates how your parents provided alternative solutions, and the example of your brother choosing between UChicago and Princeton effectively proves your point about building confidence.",
+              "Your use of figurative language strengthens your persuasive reasoning by helping the reader visualize your points. Comparing stubbornness to 'driving towards one destination in the distance, unable to see any other option' and describing confidence as 'an extra set of armor' are excellent, mature writing moves."
+            ],
+            "areas_for_improvement": [
+              "While your first and third body paragraphs use great specific stories, your second body paragraph (about preventing regret) relies on hypothetical situations ('Say you are about to make a huge... decision'). You can strengthen this paragraph by adding a concrete example, such as a time you or someone you know was stopped from making a poor choice because of a mentor's advice.",
+              "Your conclusion is currently just a single sentence that restates your thesis. To make your argument more impactful, try expanding this section to include a 'so what?' statement. Why is this an important lesson for your readers to carry into their daily lives? Leave them with a powerful final thought or a call to action.",
+              "In your third body paragraph, you mention that your brother consulted his parents and his professor, which made him confident. To deepen your persuasive reasoning, briefly explain *how* or *why* their specific advice helped him. Did the professor point out something unique about the economics program? Adding this detail will make the connection between the evidence and your claim even stronger."
+            ]
+          },
+          "next_step": {
+            "task_title": "Replacing Hypotheticals with Concrete Examples",
+            "task_description": "Rewrite the third paragraph of your essay, which currently relies on a hypothetical scenario ('Say you're about to...'). Replace this hypothetical with a specific, real-life anecdote—either from your own life, history, or a book/movie—where someone avoided a major regret because they asked for advice, detailing exactly what the original plan was, whose advice was sought, and how it prevented a bad outcome.",
+            "target_skill": "Developing concrete, specific examples to support abstract arguments"
+          },
+          "metadata": {
+            "prompt_tokens": 3639,
+            "completion_tokens": 656,
+            "total_tokens": 4295,
+            "cost_usd": 0.007829,
+            "total_latency_ms": 76037.8
+          }
+        },
+        "gemini-3-flash": {
+          "model_key": "gemini-3-flash",
+          "model_display_name": "Gemini 3 Flash",
+          "model_tier": "lightweight",
+          "essay_id": "persuade_score6_b",
+          "scoring": {
+            "score": 5,
+            "justification": "The essay effectively develops a clear point of view using strong, relevant examples—such as the personal babysitting anecdote and the specific grad school scenario—to support its claims. It is well-organized with a logical progression of ideas and demonstrates a facility with language through varied sentence structures and appropriate vocabulary. While there are minor mechanical errors, they do not detract from the overall coherence or the strength of the argument."
+          },
+          "feedback": {
+            "strengths": [
+              "Your introduction includes a clear, three-point thesis statement ('new ideas, stop you from doing something you'll regret, and even make you more confident') that acts as an effective roadmap for the reader.",
+              "You use specific, relatable anecdotes—such as the story about babysitting your sister and your brother’s grad school decision—to ground your abstract arguments in real-world consequences.",
+              "The use of figurative language, such as comparing multiple opinions to an 'extra set of armor' or the metaphor of 'driving towards one destination,' helps the reader visualize the psychological benefits of your argument."
+            ],
+            "areas_for_improvement": [
+              "While your first and third body paragraphs use strong examples, the second paragraph (about regret) is more abstract. Adding a specific scenario or 'cautionary tale' here would make your warning about regret more persuasive.",
+              "To make your argument more sophisticated, consider addressing a counter-argument. For example, you might discuss how to handle conflicting advice or the danger of 'too many cooks in the kitchen,' then explain how to filter those opinions to still make the best choice.",
+              "The conclusion currently restates your thesis almost word-for-word. You can strengthen your closing by synthesizing your points—explaining how these three benefits work together—or by leaving the reader with a final thought on the value of humility and listening."
+            ]
+          },
+          "next_step": {
+            "task_title": "The Evidence Anchor",
+            "task_description": "Rewrite the second body paragraph by replacing the hypothetical 'you' statements and generalities with a specific, 5-7 sentence anecdote (a real or realistic story) that illustrates someone avoiding a specific mistake because they listened to others. In this new version, you must avoid using the phrases 'make a better choice' or 'make a better decision' to force yourself to describe the positive outcome in a more descriptive way.",
+            "target_skill": "Strengthening persuasive arguments with concrete evidence and eliminating repetitive phrasing."
+          },
+          "metadata": {
+            "prompt_tokens": 3639,
+            "completion_tokens": 531,
+            "total_tokens": 4170,
+            "cost_usd": 0.000576,
+            "total_latency_ms": 34533.6
+          }
+        }
+      }
+    }
+  ],
+  "summary": {
+    "total_cost_usd": 0.0861,
+    "total_tokens": 82826,
+    "total_api_calls": 72,
+    "per_model": {
+      "gemini-3.1-pro": {
+        "exact_match_rate": 0.25,
+        "within_one_rate": 0.833,
+        "exact_matches": 3,
+        "within_one": 10
+      },
+      "gemini-3-flash": {
+        "exact_match_rate": 0.333,
+        "within_one_rate": 0.833,
+        "exact_matches": 4,
+        "within_one": 10
+      }
+    }
+  }
+}

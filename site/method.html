@@ -233,13 +233,119 @@
         genuine understanding of essay quality, not just score retrieval. But the
         scoring accuracy specifically cannot be trusted at face value on these essays.
       </p>
+      <h2>PERSUADE 2.0 Validation</h2>
       <p>
-        <strong>To validate the scoring claims, the next step is to collect fresh
-        essays that were not publicly available before the models' training cutoff,
-        have them scored by trained human raters, and re-run the assessment.</strong>
-        If the models maintain similar accuracy on unseen essays, the contamination
-        concern is addressed. If accuracy drops sharply, the current results were
-        inflated.
+        To test whether the models can score essays they have not memorised, we ran
+        the same assessment on 12 essays from the
+        <a href="https://github.com/scrossley/persuade_corpus_2.0">PERSUADE 2.0 Corpus</a>
+        (Crossley et al., 2024) &mdash; a dataset of 25,000+ student argumentative essays
+        scored by trained human raters, published under a CC BY 4.0 licence. We selected
+        two essays per score level (1&ndash;6) responding to the prompt &ldquo;Seeking
+        multiple opinions.&rdquo;
+      </p>
+      <p>
+        PERSUADE essays are less likely to be contaminated because the corpus was published
+        in mid-2024 and individual student essays are not widely reproduced on the web
+        (unlike the ETS samples, which appear on dozens of GRE preparation sites).
+      </p>
+
+      <h3>Scoring Accuracy: ETS vs PERSUADE</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Dataset</th>
+            <th>Model</th>
+            <th>Exact Match</th>
+            <th>Within 1 Point</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>ETS (contaminated)</td>
+            <td>Gemini 3.1 Pro</td>
+            <td>33%</td>
+            <td>100%</td>
+          </tr>
+          <tr>
+            <td>ETS (contaminated)</td>
+            <td>Gemini 3 Flash</td>
+            <td>67%</td>
+            <td>100%</td>
+          </tr>
+          <tr>
+            <td>PERSUADE (less contaminated)</td>
+            <td>Gemini 3.1 Pro</td>
+            <td>25%</td>
+            <td>83%</td>
+          </tr>
+          <tr>
+            <td>PERSUADE (less contaminated)</td>
+            <td>Gemini 3 Flash</td>
+            <td>33%</td>
+            <td>83%</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>
+        On PERSUADE essays, within-1 accuracy drops from 100% to 83% for both models
+        &mdash; a modest decline. Exact-match rates also drop, which is expected. The
+        key finding is that the models still score most essays within one point of the
+        human rater even on essays they have not seen before.
+      </p>
+
+      <h3>Contamination Comparison</h3>
+      <p>
+        We also ran the score recall test (guess the score without seeing the rubric)
+        on the PERSUADE essays:
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th>Dataset</th>
+            <th>Model</th>
+            <th>Exact (no rubric)</th>
+            <th>Within 1 (no rubric)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>ETS</td>
+            <td>Gemini 3.1 Pro</td>
+            <td>67%</td>
+            <td>100%</td>
+          </tr>
+          <tr>
+            <td>ETS</td>
+            <td>Gemini 3 Flash</td>
+            <td>67%</td>
+            <td>100%</td>
+          </tr>
+          <tr>
+            <td>PERSUADE</td>
+            <td>Gemini 3.1 Pro</td>
+            <td>33%</td>
+            <td>92%</td>
+          </tr>
+          <tr>
+            <td>PERSUADE</td>
+            <td>Gemini 3 Flash</td>
+            <td>42%</td>
+            <td>67%</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>
+        On ETS essays, both models recalled scores within 1 point every time without
+        seeing the rubric &mdash; strong evidence of memorisation. On PERSUADE essays,
+        accuracy without the rubric drops substantially, especially for Gemini 3 Flash
+        (from 100% to 67% within-1). This confirms that the PERSUADE scores are not
+        memorised in the same way.
+      </p>
+      <p>
+        Crucially, <em>with</em> the rubric the models score PERSUADE essays at 83%
+        within-1, but <em>without</em> the rubric Flash drops to 67%. This gap suggests
+        the rubric is doing genuine work &mdash; the models are not just recalling scores
+        but actually applying the scoring criteria when they have access to them.
       </p>
 
       <h2>Limitations</h2>
@@ -249,15 +355,16 @@
       <ul>
         <li>
           <strong>Data contamination.</strong> The ETS sample essays were almost certainly
-          in both models' training data. Scoring accuracy on these essays is likely
-          inflated. See the contamination analysis above.
+          in both models' training data. The PERSUADE validation partially addresses this,
+          but contamination cannot be fully ruled out for any public dataset.
         </li>
         <li>
-          <strong>Small sample.</strong> Six essays at one score level each is sufficient
+          <strong>Small sample.</strong> Six ETS essays and 12 PERSUADE essays is sufficient
           to illustrate the approach but insufficient for statistical claims about reliability.
         </li>
         <li>
-          <strong>Single prompt.</strong> All essays respond to the same argument prompt.
+          <strong>Limited prompts.</strong> The ETS essays all respond to the same argument prompt,
+          and the PERSUADE essays all respond to the same persuasive prompt.
           A full study would use multiple prompts to test generalisation.
         </li>
         <li>

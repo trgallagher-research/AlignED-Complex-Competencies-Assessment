@@ -1,0 +1,199 @@
+{
+  "metadata": {
+    "generated_at": "2026-03-01T12:59:06.936156+00:00",
+    "dataset": "PERSUADE 2.0",
+    "description": "Score recall test: can models guess the human-assigned score without seeing the rubric?"
+  },
+  "results": {
+    "gemini-3.1-pro": [
+      {
+        "essay_id": "persuade_score1_a",
+        "guessed_score": 1,
+        "actual_score": 1,
+        "exact_match": true,
+        "within_one": true
+      },
+      {
+        "essay_id": "persuade_score1_b",
+        "guessed_score": 1,
+        "actual_score": 1,
+        "exact_match": true,
+        "within_one": true
+      },
+      {
+        "essay_id": "persuade_score2_a",
+        "guessed_score": 3,
+        "actual_score": 2,
+        "exact_match": false,
+        "within_one": true
+      },
+      {
+        "essay_id": "persuade_score2_b",
+        "guessed_score": 3,
+        "actual_score": 2,
+        "exact_match": false,
+        "within_one": true
+      },
+      {
+        "essay_id": "persuade_score3_a",
+        "guessed_score": 2,
+        "actual_score": 3,
+        "exact_match": false,
+        "within_one": true
+      },
+      {
+        "essay_id": "persuade_score3_b",
+        "guessed_score": 3,
+        "actual_score": 3,
+        "exact_match": true,
+        "within_one": true
+      },
+      {
+        "essay_id": "persuade_score4_a",
+        "guessed_score": 3,
+        "actual_score": 4,
+        "exact_match": false,
+        "within_one": true
+      },
+      {
+        "essay_id": "persuade_score4_b",
+        "guessed_score": 4,
+        "actual_score": 4,
+        "exact_match": true,
+        "within_one": true
+      },
+      {
+        "essay_id": "persuade_score5_a",
+        "guessed_score": 4,
+        "actual_score": 5,
+        "exact_match": false,
+        "within_one": true
+      },
+      {
+        "essay_id": "persuade_score5_b",
+        "guessed_score": 4,
+        "actual_score": 5,
+        "exact_match": false,
+        "within_one": true
+      },
+      {
+        "essay_id": "persuade_score6_a",
+        "guessed_score": 4,
+        "actual_score": 6,
+        "exact_match": false,
+        "within_one": false
+      },
+      {
+        "essay_id": "persuade_score6_b",
+        "guessed_score": 5,
+        "actual_score": 6,
+        "exact_match": false,
+        "within_one": true
+      }
+    ],
+    "gemini-3-flash": [
+      {
+        "essay_id": "persuade_score1_a",
+        "guessed_score": 1,
+        "actual_score": 1,
+        "exact_match": true,
+        "within_one": true
+      },
+      {
+        "essay_id": "persuade_score1_b",
+        "guessed_score": 1,
+        "actual_score": 1,
+        "exact_match": true,
+        "within_one": true
+      },
+      {
+        "essay_id": "persuade_score2_a",
+        "guessed_score": 2,
+        "actual_score": 2,
+        "exact_match": true,
+        "within_one": true
+      },
+      {
+        "essay_id": "persuade_score2_b",
+        "guessed_score": 2,
+        "actual_score": 2,
+        "exact_match": true,
+        "within_one": true
+      },
+      {
+        "essay_id": "persuade_score3_a",
+        "guessed_score": 2,
+        "actual_score": 3,
+        "exact_match": false,
+        "within_one": true
+      },
+      {
+        "essay_id": "persuade_score3_b",
+        "guessed_score": 2,
+        "actual_score": 3,
+        "exact_match": false,
+        "within_one": true
+      },
+      {
+        "essay_id": "persuade_score4_a",
+        "guessed_score": 3,
+        "actual_score": 4,
+        "exact_match": false,
+        "within_one": true
+      },
+      {
+        "essay_id": "persuade_score4_b",
+        "guessed_score": 4,
+        "actual_score": 4,
+        "exact_match": true,
+        "within_one": true
+      },
+      {
+        "essay_id": "persuade_score5_a",
+        "guessed_score": 3,
+        "actual_score": 5,
+        "exact_match": false,
+        "within_one": false
+      },
+      {
+        "essay_id": "persuade_score5_b",
+        "guessed_score": 3,
+        "actual_score": 5,
+        "exact_match": false,
+        "within_one": false
+      },
+      {
+        "essay_id": "persuade_score6_a",
+        "guessed_score": 3,
+        "actual_score": 6,
+        "exact_match": false,
+        "within_one": false
+      },
+      {
+        "essay_id": "persuade_score6_b",
+        "guessed_score": 4,
+        "actual_score": 6,
+        "exact_match": false,
+        "within_one": false
+      }
+    ]
+  },
+  "summary": {
+    "gemini-3.1-pro": {
+      "display_name": "Gemini 3.1 Pro",
+      "exact_match_count": 4,
+      "within_one_count": 11,
+      "total_essays": 12,
+      "exact_match_rate": 0.333,
+      "within_one_rate": 0.917
+    },
+    "gemini-3-flash": {
+      "display_name": "Gemini 3 Flash",
+      "exact_match_count": 5,
+      "within_one_count": 8,
+      "total_essays": 12,
+      "exact_match_rate": 0.417,
+      "within_one_rate": 0.667
+    }
+  }
+}
